@@ -86,17 +86,17 @@
   },
   {
    "tag": "A",
-   "text": "A. Davis",
+   "text": "S. Barnes",
    "cls": "",
-   "href": "/nba/anthony-davis",
+   "href": "/nba/scottie-barnes",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "C. Flagg",
+   "text": "A. Davis",
    "cls": "",
-   "href": "/nba/cooper-flagg",
+   "href": "/nba/anthony-davis",
    "onclick": "",
    "opts": null
   },
@@ -110,17 +110,9 @@
   },
   {
    "tag": "A",
-   "text": "A. Sengun",
+   "text": "C. Flagg",
    "cls": "",
-   "href": "/nba/alperen-sengun",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "S. Barnes",
-   "cls": "",
-   "href": "/nba/scottie-barnes",
+   "href": "/nba/cooper-flagg",
    "onclick": "",
    "opts": null
   },
@@ -134,9 +126,9 @@
   },
   {
    "tag": "A",
-   "text": "J. Murray",
+   "text": "A. Sengun",
    "cls": "",
-   "href": "/nba/jamal-murray",
+   "href": "/nba/alperen-sengun",
    "onclick": "",
    "opts": null
   },
@@ -150,9 +142,9 @@
   },
   {
    "tag": "A",
-   "text": "D. Avdija",
+   "text": "J. Murray",
    "cls": "",
-   "href": "/nba/deni-avdija",
+   "href": "/nba/jamal-murray",
    "onclick": "",
    "opts": null
   },
@@ -182,9 +174,9 @@
   },
   {
    "tag": "A",
-   "text": "J. Brunson",
+   "text": "D. Avdija",
    "cls": "",
-   "href": "/nba/jalen-brunson",
+   "href": "/nba/deni-avdija",
    "onclick": "",
    "opts": null
   },
@@ -206,6 +198,14 @@
   },
   {
    "tag": "A",
+   "text": "J. Brunson",
+   "cls": "",
+   "href": "/nba/jalen-brunson",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
    "text": "T. Maxey",
    "cls": "",
    "href": "/nba/tyrese-maxey",
@@ -214,17 +214,17 @@
   },
   {
    "tag": "A",
-   "text": "B. Adebayo",
+   "text": "J. Embiid",
    "cls": "",
-   "href": "/nba/bam-adebayo",
+   "href": "/nba/joel-embiid",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "J. Embiid",
+   "text": "B. Adebayo",
    "cls": "",
-   "href": "/nba/joel-embiid",
+   "href": "/nba/bam-adebayo",
    "onclick": "",
    "opts": null
   },
