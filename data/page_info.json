@@ -110,6 +110,14 @@
   },
   {
    "tag": "A",
+   "text": "A. Sengun",
+   "cls": "",
+   "href": "/nba/alperen-sengun",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
    "text": "C. Flagg",
    "cls": "",
    "href": "/nba/cooper-flagg",
@@ -121,14 +129,6 @@
    "text": "F. Wagner",
    "cls": "",
    "href": "/nba/franz-wagner",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "A. Sengun",
-   "cls": "",
-   "href": "/nba/alperen-sengun",
    "onclick": "",
    "opts": null
   },
@@ -206,17 +206,17 @@
   },
   {
    "tag": "A",
-   "text": "T. Maxey",
+   "text": "D. Acuff Jr.",
    "cls": "",
-   "href": "/nba/tyrese-maxey",
+   "href": "/nba/darius-acuff",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "D. Acuff Jr.",
+   "text": "T. Maxey",
    "cls": "",
-   "href": "/nba/darius-acuff",
+   "href": "/nba/tyrese-maxey",
    "onclick": "",
    "opts": null
   },
