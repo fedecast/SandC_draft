@@ -102,14 +102,6 @@
   },
   {
    "tag": "A",
-   "text": "K. Towns",
-   "cls": "",
-   "href": "/nba/karl-anthony-towns",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
    "text": "C. Flagg",
    "cls": "",
    "href": "/nba/cooper-flagg",
@@ -118,9 +110,9 @@
   },
   {
    "tag": "A",
-   "text": "A. Sengun",
+   "text": "K. Towns",
    "cls": "",
-   "href": "/nba/alperen-sengun",
+   "href": "/nba/karl-anthony-towns",
    "onclick": "",
    "opts": null
   },
@@ -129,6 +121,14 @@
    "text": "F. Wagner",
    "cls": "",
    "href": "/nba/franz-wagner",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "A. Sengun",
+   "cls": "",
+   "href": "/nba/alperen-sengun",
    "onclick": "",
    "opts": null
   },
@@ -182,14 +182,6 @@
   },
   {
    "tag": "A",
-   "text": "J. Brunson",
-   "cls": "",
-   "href": "/nba/jalen-brunson",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
    "text": "D. Mitchell",
    "cls": "",
    "href": "/nba/donovan-mitchell",
@@ -201,6 +193,14 @@
    "text": "T. Maxey",
    "cls": "",
    "href": "/nba/tyrese-maxey",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "J. Brunson",
+   "cls": "",
+   "href": "/nba/jalen-brunson",
    "onclick": "",
    "opts": null
   },
@@ -222,9 +222,9 @@
   },
   {
    "tag": "A",
-   "text": "T. Haliburton",
+   "text": "B. Adebayo",
    "cls": "",
-   "href": "/nba/tyrese-haliburton",
+   "href": "/nba/bam-adebayo",
    "onclick": "",
    "opts": null
   },
