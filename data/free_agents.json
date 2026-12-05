@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:04:43+00:00",
+ "updated": "2026-12-05T20:26:02+00:00",
  "count": 1005,
  "columns": [
   "Player",
@@ -2655,12 +2655,12 @@
    "SPG": "0.8",
    "OWN": "2.6",
    "ADP": "289.3",
-   "CON": "$-M",
+   "CON": "$2.0M",
    "Poss/G": "",
    "FPPP": "0.00",
    "Age": "30.5",
    "Team": "-",
-   "FILTERS": "pos=g|mpg>10|FTavail|age>25|age>30|con<2|con<5|con<10|con<15|con<20|Gabe"
+   "FILTERS": "pos=g|mpg>10|FTavail|age>25|age>30|con<5|con<10|con<15|con<20|Gabe"
   },
   {
    "Player": "N. Clifford, OKC, GF",
@@ -2995,12 +2995,12 @@
    "SPG": "0.1",
    "OWN": "2.9",
    "ADP": "450",
-   "CON": "$2.4M",
+   "CON": "$-M",
    "Poss/G": "",
    "FPPP": "0.00",
    "Age": "28.9",
    "Team": "-",
-   "FILTERS": "pos=c|FTavail|age<30|age>25|g>5|con<5|con<10|con<15|con<20|Tony"
+   "FILTERS": "pos=c|FTavail|age<30|age>25|g>5|con<2|con<5|con<10|con<15|con<20|Tony"
   },
   {
    "Player": "C. Lanier, DET, G",
@@ -4035,7 +4035,7 @@
    "SPG": "0.3",
    "OWN": "2.1",
    "ADP": "296.3",
-   "CON": "$-M",
+   "CON": "$0.1M",
    "Poss/G": "",
    "FPPP": "0.00",
    "Age": "23.6",
@@ -4135,12 +4135,12 @@
    "SPG": "0.5",
    "OWN": "3.4",
    "ADP": "63.7",
-   "CON": "$-M",
+   "CON": "$2.1M",
    "Poss/G": "",
    "FPPP": "0.00",
    "Age": "36.8",
    "Team": "-",
-   "FILTERS": "pos=c|FTavail|age>25|age>30|NBAteam|Disney|con<2|con<5|con<10|con<15|con<20|Mason"
+   "FILTERS": "pos=c|FTavail|age>25|age>30|NBAteam|Disney|con<5|con<10|con<15|con<20|Mason"
   },
   {
    "Player": "J. Tate, HOU, GF",
