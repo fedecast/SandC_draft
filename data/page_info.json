@@ -86,6 +86,14 @@
   },
   {
    "tag": "A",
+   "text": "C. Flagg",
+   "cls": "",
+   "href": "/nba/cooper-flagg",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
    "text": "J. Tatum",
    "cls": "",
    "href": "/nba/jayson-tatum",
@@ -97,14 +105,6 @@
    "text": "A. Davis",
    "cls": "",
    "href": "/nba/anthony-davis",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "C. Flagg",
-   "cls": "",
-   "href": "/nba/cooper-flagg",
    "onclick": "",
    "opts": null
   },
@@ -190,17 +190,17 @@
   },
   {
    "tag": "A",
-   "text": "T. Maxey",
+   "text": "J. Brunson",
    "cls": "",
-   "href": "/nba/tyrese-maxey",
+   "href": "/nba/jalen-brunson",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "J. Brunson",
+   "text": "T. Maxey",
    "cls": "",
-   "href": "/nba/jalen-brunson",
+   "href": "/nba/tyrese-maxey",
    "onclick": "",
    "opts": null
   },
