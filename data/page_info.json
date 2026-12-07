@@ -78,6 +78,14 @@
   },
   {
    "tag": "A",
+   "text": "A. Davis",
+   "cls": "",
+   "href": "/nba/anthony-davis",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
    "text": "S. Barnes",
    "cls": "",
    "href": "/nba/scottie-barnes",
@@ -102,14 +110,6 @@
   },
   {
    "tag": "A",
-   "text": "A. Davis",
-   "cls": "",
-   "href": "/nba/anthony-davis",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
    "text": "A. Sengun",
    "cls": "",
    "href": "/nba/alperen-sengun",
@@ -118,17 +118,17 @@
   },
   {
    "tag": "A",
-   "text": "K. Towns",
+   "text": "F. Wagner",
    "cls": "",
-   "href": "/nba/karl-anthony-towns",
+   "href": "/nba/franz-wagner",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "F. Wagner",
+   "text": "K. Towns",
    "cls": "",
-   "href": "/nba/franz-wagner",
+   "href": "/nba/karl-anthony-towns",
    "onclick": "",
    "opts": null
   },
@@ -206,17 +206,17 @@
   },
   {
    "tag": "A",
-   "text": "D. Acuff Jr.",
+   "text": "J. Embiid",
    "cls": "",
-   "href": "/nba/darius-acuff",
+   "href": "/nba/joel-embiid",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "J. Embiid",
+   "text": "D. Acuff Jr.",
    "cls": "",
-   "href": "/nba/joel-embiid",
+   "href": "/nba/darius-acuff",
    "onclick": "",
    "opts": null
   },
