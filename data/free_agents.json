@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:05:44+00:00",
+ "updated": "2026-12-07T22:50:03+00:00",
  "count": 1006,
  "columns": [
   "Player",
@@ -1783,26 +1783,6 @@
    "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|g>10|con<2|con<5|con<10|con<15|con<20|Micah"
   },
   {
-   "Player": "E. Harkless, DET, G",
-   "FPPG": "8.2",
-   "FPPM": "0.70",
-   "G": "10",
-   "MPG": "11.7",
-   "PPG": "3.8",
-   "RPG": "1.5",
-   "APG": "3.0",
-   "BPG": "0.1",
-   "SPG": "0.8",
-   "OWN": "13.5",
-   "ADP": "450",
-   "CON": "$-M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "26.9",
-   "Team": "-",
-   "FILTERS": "pos=g|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|con<2|con<5|con<10|con<15|con<20|Elijah"
-  },
-  {
    "Player": "J. Richardson, ORL, G",
    "FPPG": "8.2",
    "FPPM": "0.49",
@@ -1841,6 +1821,26 @@
    "Age": "24.4",
    "Team": "-",
    "FILTERS": "pos=f|FTavail|age<25|age<30|NBAteam|g>5|g>10|con<2|con<5|con<10|con<15|con<20|Graham"
+  },
+  {
+   "Player": "E. Harkless, DET, G",
+   "FPPG": "8.1",
+   "FPPM": "0.69",
+   "G": "10",
+   "MPG": "11.7",
+   "PPG": "3.8",
+   "RPG": "1.5",
+   "APG": "3.0",
+   "BPG": "0.1",
+   "SPG": "0.8",
+   "OWN": "13.5",
+   "ADP": "450",
+   "CON": "$-M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "26.9",
+   "Team": "-",
+   "FILTERS": "pos=g|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|con<2|con<5|con<10|con<15|con<20|Elijah"
   },
   {
    "Player": "L. Nance Jr., IND, F",

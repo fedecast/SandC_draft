@@ -87,9 +87,9 @@ Player,FPPG,FPPM,G,MPG,PPG,RPG,APG,BPG,SPG,OWN,ADP,CON,Poss/G,FPPP,Age,Team,FILT
 "A. Green, MIL, GF",8.5,0.56,23,15.3,6.3,1.4,1.2,0.1,0.1,12.4,275.5,$10.0M,,0.00,27.2,-,pos=g|pos=gf|pos=f|mpg>10|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<15|con<20|AJ
 "J. Carter, ORL, G",8.4,0.60,16,14.0,5.1,1.3,1.6,0.1,0.6,8.2,290.3,$2.4M,,0.00,31.3,-,pos=g|mpg>10|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|con<5|con<10|con<15|con<20|Jevon
 "M. Peavy, OKC, GF",8.3,0.46,17,17.9,3.4,3.8,0.5,0.2,0.6,14.6,256.3,$-M,,0.00,25.4,-,pos=g|pos=gf|pos=f|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|g>10|con<2|con<5|con<10|con<15|con<20|Micah
-"E. Harkless, DET, G",8.2,0.70,10,11.7,3.8,1.5,3.0,0.1,0.8,13.5,450,$-M,,0.00,26.9,-,pos=g|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|con<2|con<5|con<10|con<15|con<20|Elijah
 "J. Richardson, ORL, G",8.2,0.49,15,16.7,4.5,1.5,1.9,0.5,0.6,14.0,188.3,$3.1M,,0.00,21.2,-,pos=g|mpg>10|FTavail|age<25|age<30|NBAteam|Disney|g>5|g>10|con<5|con<10|con<15|con<20|Jase
 "G. Ike, GSW, F",8.2,0.86,13,9.5,4.5,2.4,1.1,0.5,0.4,18.5,450,$-M,,0.00,24.4,-,pos=f|FTavail|age<25|age<30|NBAteam|g>5|g>10|con<2|con<5|con<10|con<15|con<20|Graham
+"E. Harkless, DET, G",8.1,0.69,10,11.7,3.8,1.5,3.0,0.1,0.8,13.5,450,$-M,,0.00,26.9,-,pos=g|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|con<2|con<5|con<10|con<15|con<20|Elijah
 "L. Nance Jr., IND, F",8.0,0.65,21,12.3,4.5,2.6,0.5,0.2,0.6,16.9,275.2,$2.4M,,0.00,34.0,-,pos=f|mpg>10|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Larry
 "L. Cryer, GSW, G",8.0,0.75,15,10.7,6.1,0.4,1.7,0.0,0.1,7.4,450,$-M,,0.00,25.2,-,pos=g|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|g>10|con<2|con<5|con<10|con<15|con<20|LJ
 "J. Okogie, UTA, GF",7.9,0.44,23,17.7,4.0,2.6,1.0,0.2,1.0,11.1,262.6,$6.0M,,0.00,28.3,-,pos=g|pos=gf|pos=f|mpg>10|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<10|con<15|con<20|Josh
