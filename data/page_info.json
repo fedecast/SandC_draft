@@ -70,6 +70,14 @@
   },
   {
    "tag": "A",
+   "text": "S. Barnes",
+   "cls": "",
+   "href": "/nba/scottie-barnes",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
    "text": "S. Gilgeous-Alexander",
    "cls": "",
    "href": "/nba/shai-gilgeous-alexander",
@@ -81,14 +89,6 @@
    "text": "A. Davis",
    "cls": "",
    "href": "/nba/anthony-davis",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "S. Barnes",
-   "cls": "",
-   "href": "/nba/scottie-barnes",
    "onclick": "",
    "opts": null
   },
@@ -142,6 +142,14 @@
   },
   {
    "tag": "A",
+   "text": "S. Curry",
+   "cls": "",
+   "href": "/nba/stephen-curry",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
    "text": "J. Murray",
    "cls": "",
    "href": "/nba/jamal-murray",
@@ -174,14 +182,6 @@
   },
   {
    "tag": "A",
-   "text": "S. Curry",
-   "cls": "",
-   "href": "/nba/stephen-curry",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
    "text": "D. Mitchell",
    "cls": "",
    "href": "/nba/donovan-mitchell",
@@ -193,6 +193,14 @@
    "text": "J. Brunson",
    "cls": "",
    "href": "/nba/jalen-brunson",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "T. Haliburton",
+   "cls": "",
+   "href": "/nba/tyrese-haliburton",
    "onclick": "",
    "opts": null
   },
@@ -217,14 +225,6 @@
    "text": "D. Acuff Jr.",
    "cls": "",
    "href": "/nba/darius-acuff",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "B. Adebayo",
-   "cls": "",
-   "href": "/nba/bam-adebayo",
    "onclick": "",
    "opts": null
   },
