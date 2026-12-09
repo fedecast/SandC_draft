@@ -94,17 +94,17 @@
   },
   {
    "tag": "A",
-   "text": "C. Flagg",
+   "text": "J. Tatum",
    "cls": "",
-   "href": "/nba/cooper-flagg",
+   "href": "/nba/jayson-tatum",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "J. Tatum",
+   "text": "C. Flagg",
    "cls": "",
-   "href": "/nba/jayson-tatum",
+   "href": "/nba/cooper-flagg",
    "onclick": "",
    "opts": null
   },
@@ -174,17 +174,17 @@
   },
   {
    "tag": "A",
-   "text": "J. Johnson",
+   "text": "D. Mitchell",
    "cls": "",
-   "href": "/nba/jalen-johnson",
+   "href": "/nba/donovan-mitchell",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "D. Mitchell",
+   "text": "J. Johnson",
    "cls": "",
-   "href": "/nba/donovan-mitchell",
+   "href": "/nba/jalen-johnson",
    "onclick": "",
    "opts": null
   },
