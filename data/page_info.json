@@ -110,17 +110,17 @@
   },
   {
    "tag": "A",
-   "text": "K. Towns",
+   "text": "A. Sengun",
    "cls": "",
-   "href": "/nba/karl-anthony-towns",
+   "href": "/nba/alperen-sengun",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "A. Sengun",
+   "text": "K. Towns",
    "cls": "",
-   "href": "/nba/alperen-sengun",
+   "href": "/nba/karl-anthony-towns",
    "onclick": "",
    "opts": null
   },
@@ -142,22 +142,6 @@
   },
   {
    "tag": "A",
-   "text": "P. Banchero",
-   "cls": "",
-   "href": "/nba/paolo-banchero",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "S. Curry",
-   "cls": "",
-   "href": "/nba/stephen-curry",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
    "text": "J. Murray",
    "cls": "",
    "href": "/nba/jamal-murray",
@@ -174,9 +158,17 @@
   },
   {
    "tag": "A",
-   "text": "J. Johnson",
+   "text": "P. Banchero",
    "cls": "",
-   "href": "/nba/jalen-johnson",
+   "href": "/nba/paolo-banchero",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "S. Curry",
+   "cls": "",
+   "href": "/nba/stephen-curry",
    "onclick": "",
    "opts": null
   },
@@ -214,9 +206,9 @@
   },
   {
    "tag": "A",
-   "text": "J. Embiid",
+   "text": "J. Johnson",
    "cls": "",
-   "href": "/nba/joel-embiid",
+   "href": "/nba/jalen-johnson",
    "onclick": "",
    "opts": null
   },
@@ -225,6 +217,14 @@
    "text": "Z. Williamson",
    "cls": "",
    "href": "/nba/zion-williamson",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "J. Embiid",
+   "cls": "",
+   "href": "/nba/joel-embiid",
    "onclick": "",
    "opts": null
   },
