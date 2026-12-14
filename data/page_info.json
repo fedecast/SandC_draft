@@ -86,6 +86,14 @@
   },
   {
    "tag": "A",
+   "text": "J. Tatum",
+   "cls": "",
+   "href": "/nba/jayson-tatum",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
    "text": "A. Davis",
    "cls": "",
    "href": "/nba/anthony-davis",
@@ -102,9 +110,9 @@
   },
   {
    "tag": "A",
-   "text": "J. Tatum",
+   "text": "K. Towns",
    "cls": "",
-   "href": "/nba/jayson-tatum",
+   "href": "/nba/karl-anthony-towns",
    "onclick": "",
    "opts": null
   },
@@ -113,14 +121,6 @@
    "text": "A. Sengun",
    "cls": "",
    "href": "/nba/alperen-sengun",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "K. Towns",
-   "cls": "",
-   "href": "/nba/karl-anthony-towns",
    "onclick": "",
    "opts": null
   },
