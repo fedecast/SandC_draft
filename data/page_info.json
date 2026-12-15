@@ -86,6 +86,14 @@
   },
   {
    "tag": "A",
+   "text": "C. Flagg",
+   "cls": "",
+   "href": "/nba/cooper-flagg",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
    "text": "J. Tatum",
    "cls": "",
    "href": "/nba/jayson-tatum",
@@ -102,9 +110,9 @@
   },
   {
    "tag": "A",
-   "text": "C. Flagg",
+   "text": "A. Sengun",
    "cls": "",
-   "href": "/nba/cooper-flagg",
+   "href": "/nba/alperen-sengun",
    "onclick": "",
    "opts": null
   },
@@ -113,14 +121,6 @@
    "text": "K. Towns",
    "cls": "",
    "href": "/nba/karl-anthony-towns",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "A. Sengun",
-   "cls": "",
-   "href": "/nba/alperen-sengun",
    "onclick": "",
    "opts": null
   },
@@ -137,6 +137,14 @@
    "text": "C. Cunningham",
    "cls": "",
    "href": "/nba/cade-cunningham",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "S. Curry",
+   "cls": "",
+   "href": "/nba/stephen-curry",
    "onclick": "",
    "opts": null
   },
@@ -161,14 +169,6 @@
    "text": "P. Banchero",
    "cls": "",
    "href": "/nba/paolo-banchero",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "S. Curry",
-   "cls": "",
-   "href": "/nba/stephen-curry",
    "onclick": "",
    "opts": null
   },
