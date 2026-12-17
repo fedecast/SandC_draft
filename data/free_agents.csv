@@ -19,13 +19,13 @@ Player,FPPG,FPPM,G,MPG,PPG,RPG,APG,BPG,SPG,OWN,ADP,CON,Poss/G,FPPP,Age,Team,FILT
 "N. Clowney, BKN, F",13.9,0.60,26,23.2,8.4,3.9,1.2,0.7,0.4,29.1,187.9,$5.4M,,0.00,22.4,-,pos=f|mpg>10|mpg>20|FTavail|age<25|age<30|NBAteam|g>5|g>10|g>20|con<10|con<15|con<20|Noah
 "M. Hezonja, CLE, F",13.7,0.80,24,17.1,7.6,4.9,1.5,0.1,0.4,51.3,196.3,$2.4M,,0.00,31.8,-,pos=f|mpg>10|FTavail|age>25|age>30|NBAteam|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Mario
 "D. Green, GSW, FC",13.6,0.53,21,25.9,4.1,4.6,6.0,0.7,0.9,45.5,153.7,$27.7M,,0.00,36.8,-,pos=f|pos=fc|pos=c|mpg>10|mpg>20|FTavail|age>25|age>30|NBAteam|g>5|g>10|g>20|Draymond
-"T. Lyles, MIN, FC",13.6,0.65,28,20.8,7.6,4.8,1.1,0.4,0.5,33.1,250.5,$2.4M,,0.00,31.1,-,pos=f|pos=fc|pos=c|mpg>10|mpg>20|FTavail|age>25|age>30|NBAteam|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Trey
 "C. Martin, DAL, GF",13.5,0.60,18,22.7,6.7,3.4,2.7,0.1,1.3,31.0,290.4,$10.0M,,0.00,31.2,-,pos=g|pos=gf|pos=f|mpg>10|mpg>20|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|con<15|con<20|Caleb
 "Z. Williams, LAL, GF",13.3,0.61,23,21.9,8.6,2.7,1.5,0.2,1.0,31.7,246.8,$2.4M,,0.00,25.3,-,pos=g|pos=gf|pos=f|mpg>10|mpg>20|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Ziaire
 "S. Hauser, BOS, F",13.2,0.62,27,21.5,8.4,3.0,1.3,0.2,0.6,23.3,240.6,$10.8M,,0.00,29.0,-,pos=f|mpg>10|mpg>20|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<15|con<20|Sam
 "J. Battle, TOR, F",13.2,0.65,25,20.3,9.8,3.0,0.5,0.0,0.5,24.1,450,$2.3M,,0.00,25.6,-,pos=f|mpg>10|mpg>20|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Jamison
 "I. Okoro, CHI, GF",13.1,0.52,26,25.1,8.0,2.9,1.8,0.4,0.8,18.5,271.6,$11.8M,,0.00,25.9,-,pos=g|pos=gf|pos=f|mpg>10|mpg>20|FTavail|age<30|age>25|NBAteam|g>5|g>10|g>20|con<15|con<20|Isaac
 "M. Robinson, BOS, FC",12.9,0.69,20,18.7,5.3,6.0,0.8,1.1,0.7,52.6,111.2,$15.0M,,0.00,28.7,-,pos=f|pos=fc|pos=c|mpg>10|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|con<20|Mitchell
+"G. Bitadze, ORL, C",12.7,0.70,23,18.1,5.5,5.6,0.9,1.1,0.3,38.9,192.4,$7.6M,,0.00,27.4,-,pos=c|mpg>10|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<10|con<15|con<20|Goga
 "M. Thybulle, LAL, GF",12.7,0.52,26,24.2,7.0,2.5,1.0,0.8,2.3,26.5,243.6,$2.4M,,0.00,29.8,-,pos=g|pos=gf|pos=f|mpg>10|mpg>20|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Matisse
 "A. Simons, PHI, G",12.5,0.56,27,22.2,9.7,1.6,1.1,0.1,0.4,31.7,173.5,$6.0M,,0.00,27.5,-,pos=g|mpg>10|mpg>20|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<10|con<15|con<20|Anfernee
 "C. Kispert, ATL, GF",12.5,0.85,18,14.8,9.1,2.8,1.0,0.2,0.2,39.7,285.9,$14.0M,,0.00,27.8,-,pos=g|pos=gf|pos=f|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|g>10|con<15|con<20|Corey
@@ -83,6 +83,7 @@ Player,FPPG,FPPM,G,MPG,PPG,RPG,APG,BPG,SPG,OWN,ADP,CON,Poss/G,FPPP,Age,Team,FILT
 "R. O'Neale, CHA, F",8.8,0.45,18,19.4,4.9,3.1,0.7,0.1,0.5,16.4,211.4,$10.9M,,0.00,33.6,-,pos=f|mpg>10|FTavail|age>25|age>30|NBAteam|g>5|g>10|con<15|con<20|Royce
 "A. Green, MIL, GF",8.8,0.56,27,15.6,6.4,1.5,1.2,0.1,0.1,13.8,275.5,$10.0M,,0.00,27.2,-,pos=g|pos=gf|pos=f|mpg>10|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<15|con<20|AJ
 "T. Salaun, CHA, F",8.8,0.68,21,12.9,5.1,3.0,0.2,0.4,0.4,18.8,210.1,$8.2M,,0.00,21.4,-,pos=f|mpg>10|FTavail|age<25|age<30|NBAteam|g>5|g>10|g>20|con<10|con<15|con<20|Tidjane
+"Z. Pullin, MIN, G",8.8,0.77,13,11.5,5.7,1.5,1.5,0.1,0.5,16.1,450,$-M,,0.00,25.8,-,pos=g|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|g>10|con<2|con<5|con<10|con<15|con<20|Zyon
 "T. Awaka, CHI, FC",8.8,0.86,4,10.2,2.0,5.3,0.8,0.8,0.5,15.1,191.9,$-M,,0.00,22.9,-,pos=f|pos=fc|pos=c|mpg>10|FTavail|age<25|age<30|NBAteam|con<2|con<5|con<10|con<15|con<20|Tobe
 "J. Pierre Jr., NOP, G",8.6,0.60,7,14.2,6.1,2.4,0.1,0.1,0.4,2.9,150.3,$-M,,0.00,24.4,-,pos=g|mpg>10|FTavail|age<25|age<30|NBAteam|g>5|con<2|con<5|con<10|con<15|con<20|Jaron
 "D. Cardwell, SAC, FC",8.4,0.65,17,12.9,3.2,4.3,0.7,0.7,0.4,34.1,160.8,$2.2M,,0.00,25.0,-,pos=f|pos=fc|pos=c|mpg>10|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|con<5|con<10|con<15|con<20|Dylan
@@ -114,7 +115,6 @@ Player,FPPG,FPPM,G,MPG,PPG,RPG,APG,BPG,SPG,OWN,ADP,CON,Poss/G,FPPP,Age,Team,FILT
 "J. Okogie, UTA, GF",7.1,0.43,27,16.5,3.6,2.4,1.1,0.2,0.9,11.1,262.6,$6.0M,,0.00,28.3,-,pos=g|pos=gf|pos=f|mpg>10|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<10|con<15|con<20|Josh
 "J. Clarkson, NYK, GF",6.9,0.72,13,9.6,4.9,1.5,0.4,0.2,0.2,16.7,258.1,$2.4M,,0.00,34.6,-,pos=g|pos=gf|pos=f|FTavail|age>25|age>30|NBAteam|g>5|g>10|con<5|con<10|con<15|con<20|Jordan
 "J. McLaughlin, SAS, G",6.9,0.61,20,11.4,3.0,1.8,1.6,0.1,1.0,7.1,450,$2.4M,,0.00,30.7,-,pos=g|mpg>10|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|con<5|con<10|con<15|con<20|Jordan
-"B. Miller, LAC, F",6.9,0.79,20,8.7,4.0,1.9,0.8,0.7,0.4,21.7,169.1,$1.7M,,0.00,22.9,-,pos=f|FTavail|age<25|age<30|NBAteam|Disney|g>5|g>10|con<2|con<5|con<10|con<15|con<20|Baba
 "G. Ike, GSW, F",6.9,0.83,16,8.3,3.7,2.1,1.0,0.4,0.3,15.9,450,$-M,,0.00,24.4,-,pos=f|FTavail|age<25|age<30|NBAteam|g>5|g>10|con<2|con<5|con<10|con<15|con<20|Graham
 "B. Bogdanovic, HOU, GF",6.8,0.58,24,11.9,4.7,1.2,1.1,0.1,0.4,18.0,245.3,$2.4M,,0.00,34.4,-,pos=g|pos=gf|pos=f|mpg>10|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Bogdan
 "E. Harkless, DET, G",6.8,0.68,12,9.9,3.2,1.3,2.5,0.1,0.7,9.5,450,$-M,,0.00,26.9,-,pos=g|FTavail|age<30|age>25|NBAteam|g>5|g>10|con<2|con<5|con<10|con<15|con<20|Elijah
@@ -145,8 +145,8 @@ Player,FPPG,FPPM,G,MPG,PPG,RPG,APG,BPG,SPG,OWN,ADP,CON,Poss/G,FPPP,Age,Team,FILT
 "J. Gillespie, SAS, G",5.9,0.63,8,9.3,3.5,0.6,1.0,0.1,0.9,12.2,127.9,$-M,,0.00,22.8,-,pos=g|FTavail|age<25|age<30|NBAteam|Disney|g>5|con<2|con<5|con<10|con<15|con<20|Ja'Kobi
 "Q. Post, MEM, C",5.8,0.59,17,9.8,3.5,2.1,0.3,0.1,0.3,17.5,213.2,$9.0M,,0.00,26.8,-,pos=c|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|con<10|con<15|con<20|Quinten
 "W. Riley, WAS, F",5.8,0.52,24,11.2,4.2,1.1,0.5,0.1,0.3,17.7,210.7,$3.7M,,0.00,20.9,-,pos=f|mpg>10|FTavail|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Will
+"C. Youngblood, POR, GF",5.8,0.52,10,11.1,4.4,1.2,0.7,0.1,0.3,2.9,450,$-M,,0.00,24.8,-,pos=g|pos=gf|pos=f|mpg>10|FTavail|age<25|age<30|NBAteam|Disney|g>5|con<2|con<5|con<10|con<15|con<20|Chris
 "K. Brown, IND, F",5.7,0.54,9,10.4,3.6,1.6,0.8,0.0,0.1,7.1,251.3,$-M,,0.00,27.0,-,pos=f|mpg>10|FTavail|age<30|age>25|NBAteam|Disney|g>5|con<2|con<5|con<10|con<15|con<20|Kobe
-"C. Youngblood, POR, GF",5.7,0.51,10,11.1,4.4,1.2,0.6,0.1,0.3,2.9,450,$-M,,0.00,24.8,-,pos=g|pos=gf|pos=f|mpg>10|FTavail|age<25|age<30|NBAteam|Disney|g>5|con<2|con<5|con<10|con<15|con<20|Chris
 "V. Krejci, POR, G",5.6,0.54,7,10.3,2.7,1.6,1.1,0.0,0.4,6.6,240.3,$2.7M,,0.00,26.5,-,pos=g|mpg>10|FTavail|age<30|age>25|NBAteam|Disney|g>5|con<5|con<10|con<15|con<20|Vit
 "R. Rupert, PHI, GF",5.6,0.73,5,7.7,2.4,2.6,0.6,0.0,0.4,2.6,450,$-M,,0.00,22.6,-,pos=g|pos=gf|pos=f|FTavail|age<25|age<30|NBAteam|Disney|con<2|con<5|con<10|con<15|con<20|Rayan
 "Y. Hansen, POR, C",5.5,0.65,11,8.4,2.9,2.3,0.8,0.1,0.3,18.5,199.3,$4.6M,,0.00,21.5,-,pos=c|FTavail|age<25|age<30|NBAteam|Disney|g>5|g>10|con<5|con<10|con<15|con<20|Yang
