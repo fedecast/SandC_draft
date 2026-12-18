@@ -150,6 +150,14 @@
   },
   {
    "tag": "A",
+   "text": "J. Murray",
+   "cls": "",
+   "href": "/nba/jamal-murray",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
    "text": "P. Banchero",
    "cls": "",
    "href": "/nba/paolo-banchero",
@@ -161,14 +169,6 @@
    "text": "D. Avdija",
    "cls": "",
    "href": "/nba/deni-avdija",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "J. Murray",
-   "cls": "",
-   "href": "/nba/jamal-murray",
    "onclick": "",
    "opts": null
   },
