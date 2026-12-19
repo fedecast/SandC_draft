@@ -78,14 +78,6 @@
   },
   {
    "tag": "A",
-   "text": "S. Gilgeous-Alexander",
-   "cls": "",
-   "href": "/nba/shai-gilgeous-alexander",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
    "text": "C. Flagg",
    "cls": "",
    "href": "/nba/cooper-flagg",
@@ -94,17 +86,25 @@
   },
   {
    "tag": "A",
-   "text": "A. Davis",
+   "text": "J. Tatum",
    "cls": "",
-   "href": "/nba/anthony-davis",
+   "href": "/nba/jayson-tatum",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "J. Tatum",
+   "text": "S. Gilgeous-Alexander",
    "cls": "",
-   "href": "/nba/jayson-tatum",
+   "href": "/nba/shai-gilgeous-alexander",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "A. Davis",
+   "cls": "",
+   "href": "/nba/anthony-davis",
    "onclick": "",
    "opts": null
   },
@@ -142,17 +142,17 @@
   },
   {
    "tag": "A",
-   "text": "S. Curry",
+   "text": "J. Murray",
    "cls": "",
-   "href": "/nba/stephen-curry",
+   "href": "/nba/jamal-murray",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "J. Murray",
+   "text": "S. Curry",
    "cls": "",
-   "href": "/nba/jamal-murray",
+   "href": "/nba/stephen-curry",
    "onclick": "",
    "opts": null
   },
@@ -190,6 +190,14 @@
   },
   {
    "tag": "A",
+   "text": "A. Reaves",
+   "cls": "",
+   "href": "/nba/austin-reaves",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
    "text": "D. Acuff Jr.",
    "cls": "",
    "href": "/nba/darius-acuff",
@@ -217,14 +225,6 @@
    "text": "J. Embiid",
    "cls": "",
    "href": "/nba/joel-embiid",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "B. Adebayo",
-   "cls": "",
-   "href": "/nba/bam-adebayo",
    "onclick": "",
    "opts": null
   },
