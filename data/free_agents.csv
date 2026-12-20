@@ -1,5 +1,5 @@
 Player,FPPG,FPPM,G,MPG,PPG,RPG,APG,BPG,SPG,OWN,ADP,CON,Poss/G,FPPP,Age,Team,FILTERS
-"D. Hunter, SAC, F",21.0,0.61,24,34.3,14.8,4.8,2.1,0.3,0.6,35.4,203.6,$24.9M,,0.00,29.1,-,pos=f|mpg>10|mpg>20|mpg>30|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|De'Andre
+"D. Hunter, SAC, F",20.9,0.61,24,34.3,14.8,4.7,2.1,0.3,0.6,35.4,203.6,$24.9M,,0.00,29.1,-,pos=f|mpg>10|mpg>20|mpg>30|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|De'Andre
 "T. Camara, POR, F",19.3,0.61,28,31.9,13.4,4.3,1.5,0.6,0.9,48.1,155.7,$18.1M,,0.00,26.6,-,pos=f|mpg>10|mpg>20|mpg>30|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<20|Toumani
 "T. Shannon Jr., MIN, GF",18.5,0.75,22,24.8,13.6,3.0,3.0,0.0,0.5,51.3,225.9,$2.8M,,0.00,26.4,-,pos=g|pos=gf|pos=f|mpg>10|mpg>20|FTavail|age<30|age>25|NBAteam|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Terrence
 "J. Walter, TOR, G",17.7,0.57,27,31.4,11.3,3.9,2.1,0.2,1.1,33.6,260.0,$3.8M,,0.00,22.3,-,pos=g|mpg>10|mpg>20|mpg>30|FTavail|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Ja'Kobe
@@ -86,8 +86,8 @@ Player,FPPG,FPPM,G,MPG,PPG,RPG,APG,BPG,SPG,OWN,ADP,CON,Poss/G,FPPP,Age,Team,FILT
 "B. Smith, IND, G",8.5,0.59,17,14.3,3.9,1.5,3.0,0.2,0.8,12.2,127.0,$-M,,0.00,23.4,-,pos=g|mpg>10|FTavail|age<25|age<30|NBAteam|Disney|g>5|g>10|con<2|con<5|con<10|con<15|con<20|Braden
 "D. Cardwell, SAC, FC",8.4,0.65,17,12.9,3.2,4.3,0.7,0.7,0.4,33.1,160.8,$2.2M,,0.00,25.0,-,pos=f|pos=fc|pos=c|mpg>10|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|con<5|con<10|con<15|con<20|Dylan
 "C. Capela, HOU, C",8.3,0.72,12,11.5,2.4,4.1,1.1,0.7,0.5,24.9,225.2,$7.0M,,0.00,32.6,-,pos=c|mpg>10|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|con<10|con<15|con<20|Clint
-"G. Payton II, GSW, GF",8.3,0.57,24,14.4,5.1,2.2,0.9,0.2,0.8,21.4,171.2,$2.4M,,0.00,34.1,-,pos=g|pos=gf|pos=f|mpg>10|FTavail|age>25|age>30|NBAteam|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Gary
 "Z. Pullin, MIN, G",8.3,0.76,14,10.9,5.3,1.4,1.4,0.1,0.4,14.0,450,$-M,,0.00,25.8,-,pos=g|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|g>10|con<2|con<5|con<10|con<15|con<20|Zyon
+"G. Payton II, GSW, GF",8.2,0.57,24,14.4,5.1,2.2,0.9,0.1,0.8,21.4,171.2,$2.4M,,0.00,34.1,-,pos=g|pos=gf|pos=f|mpg>10|FTavail|age>25|age>30|NBAteam|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Gary
 "K. Ellis, BKN, G",8.2,0.44,26,18.7,4.2,1.7,1.6,0.5,0.8,15.9,268.7,$9.0M,,0.00,27.0,-,pos=g|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|g>10|g>20|con<10|con<15|con<20|Keon
 "L. Cryer, GSW, G",8.2,0.78,17,10.5,6.3,0.6,1.5,0.0,0.1,6.3,450,$-M,,0.00,25.2,-,pos=g|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|g>10|con<2|con<5|con<10|con<15|con<20|LJ
 "J. Clark, MIN, GF",8.1,0.59,14,13.6,4.6,2.1,0.9,0.1,0.9,8.2,285.6,$3.1M,,0.00,25.2,-,pos=g|pos=gf|pos=f|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|g>10|con<5|con<10|con<15|con<20|Jaylen
@@ -100,8 +100,8 @@ Player,FPPG,FPPM,G,MPG,PPG,RPG,APG,BPG,SPG,OWN,ADP,CON,Poss/G,FPPP,Age,Team,FILT
 "L. Nance Jr., IND, F",7.7,0.62,24,12.4,4.3,2.5,0.6,0.2,0.6,14.6,275.2,$2.4M,,0.00,34.0,-,pos=f|mpg>10|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Larry
 "J. Carter, ORL, G",7.7,0.57,21,13.5,4.7,1.0,1.6,0.1,0.7,6.6,290.3,$2.4M,,0.00,31.3,-,pos=g|mpg>10|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Jevon
 "T. Jackson-Davis, TOR, C",7.7,0.88,15,8.7,3.3,2.9,0.5,0.5,0.7,20.9,243.9,$2.4M,,0.00,26.8,-,pos=c|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|con<5|con<10|con<15|con<20|Trayce
+"G. Trent Jr., MIL, GF",7.6,0.59,12,12.8,5.8,0.8,0.6,0.0,0.8,8.5,241.0,$15.2M,,0.00,27.9,-,pos=g|pos=gf|pos=f|mpg>10|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|con<20|Gary
 "R. Dennis, ATL, G",7.6,0.95,7,8.0,4.3,1.6,1.9,0.1,0.4,3.2,450,$-M,,0.00,25.7,-,pos=g|FTavail|age<30|age>25|NBAteam|g>5|con<2|con<5|con<10|con<15|con<20|RayJ
-"G. Trent Jr., MIL, GF",7.5,0.59,12,12.8,5.8,0.8,0.5,0.0,0.8,8.5,241.0,$15.2M,,0.00,27.9,-,pos=g|pos=gf|pos=f|mpg>10|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|con<20|Gary
 "O. Prosper, MEM, F",7.5,0.66,20,11.4,5.3,2.1,0.5,0.1,0.2,16.1,222.9,$2.5M,,0.00,24.5,-,pos=f|mpg>10|FTavail|age<25|age<30|NBAteam|Disney|g>5|g>10|con<5|con<10|con<15|con<20|Olivier-Maxence
 "T. Smith, DET, C",7.5,0.77,17,9.7,3.1,3.7,0.6,0.5,0.2,13.5,300.3,$2.4M,,0.00,26.4,-,pos=c|FTavail|age<30|age>25|NBAteam|g>5|g>10|con<5|con<10|con<15|con<20|Tolu
 "C. Ryan, MIL, G",7.5,1.27,2,5.9,6.5,1.0,0.5,0.0,0.5,1.9,218.9,$-M,,0.00,28.2,-,pos=g|FTavail|age<30|age>25|NBAteam|Disney|con<2|con<5|con<10|con<15|con<20|Cormac
