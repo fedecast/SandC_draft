@@ -182,6 +182,14 @@
   },
   {
    "tag": "A",
+   "text": "D. Acuff Jr.",
+   "cls": "",
+   "href": "/nba/darius-acuff",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
    "text": "A. Reaves",
    "cls": "",
    "href": "/nba/austin-reaves",
@@ -198,14 +206,6 @@
   },
   {
    "tag": "A",
-   "text": "D. Acuff Jr.",
-   "cls": "",
-   "href": "/nba/darius-acuff",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
    "text": "D. Booker",
    "cls": "",
    "href": "/nba/devin-booker",
@@ -214,17 +214,17 @@
   },
   {
    "tag": "A",
-   "text": "T. Maxey",
+   "text": "B. Adebayo",
    "cls": "",
-   "href": "/nba/tyrese-maxey",
+   "href": "/nba/bam-adebayo",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "J. Johnson",
+   "text": "T. Maxey",
    "cls": "",
-   "href": "/nba/jalen-johnson",
+   "href": "/nba/tyrese-maxey",
    "onclick": "",
    "opts": null
   },
