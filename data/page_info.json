@@ -110,17 +110,17 @@
   },
   {
    "tag": "A",
-   "text": "A. Sengun",
+   "text": "K. Towns",
    "cls": "",
-   "href": "/nba/alperen-sengun",
+   "href": "/nba/karl-anthony-towns",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "K. Towns",
+   "text": "A. Sengun",
    "cls": "",
-   "href": "/nba/karl-anthony-towns",
+   "href": "/nba/alperen-sengun",
    "onclick": "",
    "opts": null
   },
@@ -142,17 +142,17 @@
   },
   {
    "tag": "A",
-   "text": "J. Murray",
+   "text": "S. Curry",
    "cls": "",
-   "href": "/nba/jamal-murray",
+   "href": "/nba/stephen-curry",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "S. Curry",
+   "text": "J. Murray",
    "cls": "",
-   "href": "/nba/stephen-curry",
+   "href": "/nba/jamal-murray",
    "onclick": "",
    "opts": null
   },
@@ -182,17 +182,9 @@
   },
   {
    "tag": "A",
-   "text": "D. Acuff Jr.",
+   "text": "D. Booker",
    "cls": "",
-   "href": "/nba/darius-acuff",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "A. Reaves",
-   "cls": "",
-   "href": "/nba/austin-reaves",
+   "href": "/nba/devin-booker",
    "onclick": "",
    "opts": null
   },
@@ -206,9 +198,9 @@
   },
   {
    "tag": "A",
-   "text": "D. Booker",
+   "text": "D. Acuff Jr.",
    "cls": "",
-   "href": "/nba/devin-booker",
+   "href": "/nba/darius-acuff",
    "onclick": "",
    "opts": null
   },
@@ -222,9 +214,17 @@
   },
   {
    "tag": "A",
-   "text": "T. Maxey",
+   "text": "A. Reaves",
    "cls": "",
-   "href": "/nba/tyrese-maxey",
+   "href": "/nba/austin-reaves",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "J. Johnson",
+   "cls": "",
+   "href": "/nba/jalen-johnson",
    "onclick": "",
    "opts": null
   },
