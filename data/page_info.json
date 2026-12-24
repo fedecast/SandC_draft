@@ -54,17 +54,17 @@
   },
   {
    "tag": "A",
-   "text": "N. Jokic",
+   "text": "C. Flagg",
    "cls": "",
-   "href": "/nba/nikola-jokic",
+   "href": "/nba/cooper-flagg",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "C. Flagg",
+   "text": "N. Jokic",
    "cls": "",
-   "href": "/nba/cooper-flagg",
+   "href": "/nba/nikola-jokic",
    "onclick": "",
    "opts": null
   },
@@ -206,25 +206,25 @@
   },
   {
    "tag": "A",
-   "text": "B. Adebayo",
-   "cls": "",
-   "href": "/nba/bam-adebayo",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "A. Reaves",
-   "cls": "",
-   "href": "/nba/austin-reaves",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
    "text": "J. Johnson",
    "cls": "",
    "href": "/nba/jalen-johnson",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "J. Embiid",
+   "cls": "",
+   "href": "/nba/joel-embiid",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "B. Adebayo",
+   "cls": "",
+   "href": "/nba/bam-adebayo",
    "onclick": "",
    "opts": null
   },
