@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:37:41+00:00",
+ "updated": "2026-12-24T14:24:16+00:00",
  "count": 1264,
  "columns": [
   "Player",
@@ -3339,8 +3339,8 @@
    "Poss/G": "",
    "FPPP": "0.00",
    "Age": "29.9",
-   "Team": "-",
-   "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|mpg>20|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<15|con<20|Derrick"
+   "Team": "VIC",
+   "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|mpg>20|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<15|con<20|Derrick"
   },
   {
    "Player": "C. Gillespie, PHX, G",
@@ -4303,6 +4303,26 @@
    "FILTERS": "pos=f|mpg>10|mpg>20|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|con<5|con<10|con<15|con<20|DeMar"
   },
   {
+   "Player": "M. Johnson Jr., DAL, FC",
+   "FPPG": "14.1",
+   "FPPM": "0.72",
+   "G": "28",
+   "MPG": "19.7",
+   "PPG": "7.4",
+   "RPG": "5.2",
+   "APG": "1.6",
+   "BPG": "0.4",
+   "SPG": "0.7",
+   "OWN": "52.4",
+   "ADP": "113.7",
+   "CON": "$6.8M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "20.9",
+   "Team": "ALB",
+   "FILTERS": "pos=f|pos=fc|pos=c|mpg>10|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|con<10|con<15|con<20|Morez"
+  },
+  {
    "Player": "B. Portis, MIA, FC",
    "FPPG": "14.0",
    "FPPM": "0.76",
@@ -4341,26 +4361,6 @@
    "Age": "25.2",
    "Team": "SPI",
    "FILTERS": "pos=f|mpg>10|mpg>20|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<10|con<15|con<20|Jake"
-  },
-  {
-   "Player": "M. Johnson Jr., DAL, FC",
-   "FPPG": "14.0",
-   "FPPM": "0.71",
-   "G": "28",
-   "MPG": "19.7",
-   "PPG": "7.4",
-   "RPG": "5.2",
-   "APG": "1.6",
-   "BPG": "0.3",
-   "SPG": "0.7",
-   "OWN": "52.4",
-   "ADP": "113.7",
-   "CON": "$6.8M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "20.9",
-   "Team": "ALB",
-   "FILTERS": "pos=f|pos=fc|pos=c|mpg>10|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|con<10|con<15|con<20|Morez"
   },
   {
    "Player": "D. Schroder, CHA, G",
@@ -5199,8 +5199,8 @@
    "Poss/G": "",
    "FPPP": "0.00",
    "Age": "23.6",
-   "Team": "VIC",
-   "FILTERS": "pos=f|pos=fc|pos=c|mpg>10|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|con<10|con<15|con<20|Ousmane"
+   "Team": "-",
+   "FILTERS": "pos=f|pos=fc|pos=c|mpg>10|FTavail|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|con<10|con<15|con<20|Ousmane"
   },
   {
    "Player": "P. Williams, CHI, F",
