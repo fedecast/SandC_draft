@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:39:06+00:00",
+ "updated": "2026-12-25T20:12:31+00:00",
  "count": 1264,
  "columns": [
   "Player",
@@ -24,14 +24,14 @@
  "players": [
   {
    "Player": "V. Wembanyama, SAS, C",
-   "FPPG": "50.0",
+   "FPPG": "50.2",
    "FPPM": "1.58",
-   "G": "29",
-   "MPG": "31.7",
-   "PPG": "31.6",
+   "G": "30",
+   "MPG": "31.8",
+   "PPG": "31.9",
    "RPG": "12.6",
-   "APG": "3.0",
-   "BPG": "3.7",
+   "APG": "2.9",
+   "BPG": "3.6",
    "SPG": "1.4",
    "OWN": "99.7",
    "ADP": "3.9",
@@ -223,26 +223,6 @@
    "FILTERS": "pos=c|mpg>10|mpg>20|mpg>30|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|Anthony"
   },
   {
-   "Player": "K. Towns, NYK, C",
-   "FPPG": "37.8",
-   "FPPM": "1.14",
-   "G": "28",
-   "MPG": "33.1",
-   "PPG": "21.4",
-   "RPG": "13.5",
-   "APG": "4.1",
-   "BPG": "0.9",
-   "SPG": "0.8",
-   "OWN": "98.4",
-   "ADP": "18.0",
-   "CON": "$57.1M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "31.1",
-   "Team": "BOL",
-   "FILTERS": "pos=c|mpg>10|mpg>20|mpg>30|age>25|age>30|NBAteam|g>5|g>10|g>20|Karl-Anthony"
-  },
-  {
    "Player": "A. Sengun, HOU, C",
    "FPPG": "37.7",
    "FPPM": "1.14",
@@ -261,6 +241,26 @@
    "Age": "24.4",
    "Team": "SAN",
    "FILTERS": "pos=c|mpg>10|mpg>20|mpg>30|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|Alperen"
+  },
+  {
+   "Player": "K. Towns, NYK, C",
+   "FPPG": "37.4",
+   "FPPM": "1.13",
+   "G": "29",
+   "MPG": "33.1",
+   "PPG": "21.1",
+   "RPG": "13.4",
+   "APG": "4.0",
+   "BPG": "0.8",
+   "SPG": "0.9",
+   "OWN": "98.4",
+   "ADP": "18.0",
+   "CON": "$57.1M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "31.1",
+   "Team": "BOL",
+   "FILTERS": "pos=c|mpg>10|mpg>20|mpg>30|age>25|age>30|NBAteam|g>5|g>10|g>20|Karl-Anthony"
   },
   {
    "Player": "F. Wagner, ORL, F",
@@ -403,6 +403,26 @@
    "FILTERS": "pos=g|mpg>10|mpg>20|mpg>30|age>25|age>30|NBAteam|g>5|g>10|g>20|Donovan"
   },
   {
+   "Player": "J. Brunson, NYK, G",
+   "FPPG": "33.5",
+   "FPPM": "0.94",
+   "G": "30",
+   "MPG": "35.4",
+   "PPG": "25.7",
+   "RPG": "3.0",
+   "APG": "6.0",
+   "BPG": "0.3",
+   "SPG": "0.8",
+   "OWN": "98.7",
+   "ADP": "23.4",
+   "CON": "$37.7M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "30.3",
+   "Team": "VEG",
+   "FILTERS": "pos=g|mpg>10|mpg>20|mpg>30|age>25|age>30|NBAteam|g>5|g>10|g>20|Jalen"
+  },
+  {
    "Player": "D. Booker, PHX, GF",
    "FPPG": "33.2",
    "FPPM": "0.95",
@@ -421,26 +441,6 @@
    "Age": "30.2",
    "Team": "VIL",
    "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|mpg>20|mpg>30|age>25|age>30|NBAteam|g>5|g>10|g>20|Devin"
-  },
-  {
-   "Player": "J. Brunson, NYK, G",
-   "FPPG": "33.2",
-   "FPPM": "0.94",
-   "G": "29",
-   "MPG": "35.4",
-   "PPG": "25.5",
-   "RPG": "2.8",
-   "APG": "6.1",
-   "BPG": "0.3",
-   "SPG": "0.8",
-   "OWN": "98.7",
-   "ADP": "23.4",
-   "CON": "$37.7M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "30.3",
-   "Team": "VEG",
-   "FILTERS": "pos=g|mpg>10|mpg>20|mpg>30|age>25|age>30|NBAteam|g>5|g>10|g>20|Jalen"
   },
   {
    "Player": "D. Acuff Jr., SAC, G",
@@ -743,26 +743,6 @@
    "FILTERS": "pos=c|mpg>10|mpg>20|mpg>30|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|Domantas"
   },
   {
-   "Player": "S. Castle, SAS, G",
-   "FPPG": "28.9",
-   "FPPM": "0.92",
-   "G": "31",
-   "MPG": "31.5",
-   "PPG": "17.8",
-   "RPG": "5.2",
-   "APG": "6.9",
-   "BPG": "0.5",
-   "SPG": "1.2",
-   "OWN": "98.9",
-   "ADP": "45.3",
-   "CON": "$10.0M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "22.2",
-   "Team": "PHO",
-   "FILTERS": "pos=g|mpg>10|mpg>20|mpg>30|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|g>30|con<15|con<20|Stephon"
-  },
-  {
    "Player": "J. Harden, CLE, G",
    "FPPG": "28.8",
    "FPPM": "0.85",
@@ -843,6 +823,26 @@
    "FILTERS": "pos=f|mpg>10|mpg>20|mpg>30|age<25|age<30|NBAteam|g>5|g>10|g>20|con<10|con<15|con<20|Yaxel"
   },
   {
+   "Player": "S. Castle, SAS, G",
+   "FPPG": "28.4",
+   "FPPM": "0.90",
+   "G": "32",
+   "MPG": "31.6",
+   "PPG": "17.4",
+   "RPG": "5.1",
+   "APG": "6.9",
+   "BPG": "0.5",
+   "SPG": "1.3",
+   "OWN": "98.9",
+   "ADP": "45.3",
+   "CON": "$10.0M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "22.2",
+   "Team": "PHO",
+   "FILTERS": "pos=g|mpg>10|mpg>20|mpg>30|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|g>30|con<15|con<20|Stephon"
+  },
+  {
    "Player": "C. Coward, MEM, F",
    "FPPG": "28.4",
    "FPPM": "0.96",
@@ -921,26 +921,6 @@
    "Age": "34.8",
    "Team": "WAS",
    "FILTERS": "pos=g|mpg>10|mpg>20|mpg>30|age>25|age>30|NBAteam|Disney|g>5|g>10|Kyrie"
-  },
-  {
-   "Player": "D. Harper, SAS, G",
-   "FPPG": "28.0",
-   "FPPM": "0.91",
-   "G": "25",
-   "MPG": "30.7",
-   "PPG": "19.4",
-   "RPG": "5.0",
-   "APG": "4.5",
-   "BPG": "0.1",
-   "SPG": "0.8",
-   "OWN": "98.1",
-   "ADP": "73.7",
-   "CON": "$13.0M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "20.8",
-   "Team": "SAN",
-   "FILTERS": "pos=g|mpg>10|mpg>20|mpg>30|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|con<15|con<20|Dylan"
   },
   {
    "Player": "R. Barrett, TOR, GF",
@@ -1061,6 +1041,26 @@
    "Age": "28.3",
    "Team": "WAS",
    "FILTERS": "pos=g|mpg>10|mpg>20|mpg>30|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|g>30|Trae"
+  },
+  {
+   "Player": "D. Harper, SAS, G",
+   "FPPG": "27.4",
+   "FPPM": "0.89",
+   "G": "26",
+   "MPG": "30.9",
+   "PPG": "18.8",
+   "RPG": "4.9",
+   "APG": "4.7",
+   "BPG": "0.1",
+   "SPG": "0.8",
+   "OWN": "98.1",
+   "ADP": "73.7",
+   "CON": "$13.0M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "20.8",
+   "Team": "SAN",
+   "FILTERS": "pos=g|mpg>10|mpg>20|mpg>30|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|con<15|con<20|Dylan"
   },
   {
    "Player": "J. McDaniels, MIN, F",
@@ -1623,26 +1623,6 @@
    "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|mpg>20|mpg>30|age<30|age>25|NBAteam|g>5|g>10|g>20|Trey"
   },
   {
-   "Player": "O. Anunoby, NYK, F",
-   "FPPG": "24.1",
-   "FPPM": "0.72",
-   "G": "24",
-   "MPG": "33.4",
-   "PPG": "16.1",
-   "RPG": "5.5",
-   "APG": "2.2",
-   "BPG": "0.8",
-   "SPG": "1.2",
-   "OWN": "78.8",
-   "ADP": "101.4",
-   "CON": "$42.5M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "29.5",
-   "Team": "VEG",
-   "FILTERS": "pos=f|mpg>10|mpg>20|mpg>30|age<30|age>25|NBAteam|g>5|g>10|g>20|OG"
-  },
-  {
    "Player": "J. Fears, NOP, G",
    "FPPG": "24.1",
    "FPPM": "0.77",
@@ -1701,6 +1681,26 @@
    "Age": "23.6",
    "Team": "OPE",
    "FILTERS": "pos=f|mpg>10|mpg>20|mpg>30|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|Jabari"
+  },
+  {
+   "Player": "O. Anunoby, NYK, F",
+   "FPPG": "23.8",
+   "FPPM": "0.71",
+   "G": "25",
+   "MPG": "33.5",
+   "PPG": "15.8",
+   "RPG": "5.6",
+   "APG": "2.2",
+   "BPG": "0.8",
+   "SPG": "1.2",
+   "OWN": "78.8",
+   "ADP": "101.4",
+   "CON": "$42.5M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "29.5",
+   "Team": "VEG",
+   "FILTERS": "pos=f|mpg>10|mpg>20|mpg>30|age<30|age>25|NBAteam|g>5|g>10|g>20|OG"
   },
   {
    "Player": "J. Giddey, CHI, G",
@@ -2263,7 +2263,7 @@
    "FILTERS": "pos=f|mpg>10|mpg>20|age<25|age<30|NBAteam|g>5|g>10|g>20|con<10|con<15|con<20|Matas"
   },
   {
-   "Player": "R. Hachimura, LAC, F",
+   "Player": "R. Hachimura, DEN, F",
    "FPPG": "21.6",
    "FPPM": "0.73",
    "G": "25",
@@ -2563,6 +2563,26 @@
    "FILTERS": "pos=f|mpg>10|mpg>20|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|Kyle"
   },
   {
+   "Player": "D. Vassell, SAS, GF",
+   "FPPG": "20.1",
+   "FPPM": "0.64",
+   "G": "30",
+   "MPG": "31.6",
+   "PPG": "12.1",
+   "RPG": "3.8",
+   "APG": "2.9",
+   "BPG": "0.5",
+   "SPG": "1.6",
+   "OWN": "65.3",
+   "ADP": "135.2",
+   "CON": "$27.5M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "26.4",
+   "Team": "OPE",
+   "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|mpg>20|mpg>30|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|Devin"
+  },
+  {
    "Player": "P. Pritchard, BOS, G",
    "FPPG": "20.1",
    "FPPM": "0.70",
@@ -2663,24 +2683,24 @@
    "FILTERS": "pos=c|mpg>10|mpg>20|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<20|Daniel"
   },
   {
-   "Player": "D. Vassell, SAS, GF",
-   "FPPG": "20.0",
-   "FPPM": "0.64",
-   "G": "29",
-   "MPG": "31.5",
-   "PPG": "12.0",
-   "RPG": "3.7",
-   "APG": "3.0",
-   "BPG": "0.5",
-   "SPG": "1.7",
-   "OWN": "65.3",
-   "ADP": "135.2",
-   "CON": "$27.5M",
+   "Player": "J. Hart, NYK, GF",
+   "FPPG": "19.9",
+   "FPPM": "0.62",
+   "G": "26",
+   "MPG": "31.9",
+   "PPG": "8.5",
+   "RPG": "6.7",
+   "APG": "4.7",
+   "BPG": "0.2",
+   "SPG": "1.3",
+   "OWN": "71.7",
+   "ADP": "91.6",
+   "CON": "$20.9M",
    "Poss/G": "",
    "FPPP": "0.00",
-   "Age": "26.4",
-   "Team": "OPE",
-   "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|mpg>20|mpg>30|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|Devin"
+   "Age": "31.8",
+   "Team": "WAS",
+   "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|mpg>20|mpg>30|age>25|age>30|NBAteam|g>5|g>10|g>20|Josh"
   },
   {
    "Player": "D. Robinson, DET, GF",
@@ -2781,26 +2801,6 @@
    "Age": "20.6",
    "Team": "ALT",
    "FILTERS": "pos=g|mpg>10|mpg>20|age<25|age<30|NBAteam|g>5|g>10|g>20|con<10|con<15|con<20|Mikel"
-  },
-  {
-   "Player": "J. Hart, NYK, GF",
-   "FPPG": "19.6",
-   "FPPM": "0.61",
-   "G": "25",
-   "MPG": "31.9",
-   "PPG": "8.2",
-   "RPG": "6.5",
-   "APG": "4.8",
-   "BPG": "0.2",
-   "SPG": "1.3",
-   "OWN": "71.7",
-   "ADP": "91.6",
-   "CON": "$20.9M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "31.8",
-   "Team": "WAS",
-   "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|mpg>20|mpg>30|age>25|age>30|NBAteam|g>5|g>10|g>20|Josh"
   },
   {
    "Player": "G. Allen, CHA, G",
@@ -3023,26 +3023,6 @@
    "FILTERS": "pos=g|mpg>10|mpg>20|age>25|age>30|NBAteam|g>5|g>10|Dejounte"
   },
   {
-   "Player": "M. Bridges, NYK, F",
-   "FPPG": "18.8",
-   "FPPM": "0.62",
-   "G": "30",
-   "MPG": "30.2",
-   "PPG": "11.8",
-   "RPG": "3.7",
-   "APG": "2.9",
-   "BPG": "0.6",
-   "SPG": "1.1",
-   "OWN": "60.1",
-   "ADP": "112.9",
-   "CON": "$33.5M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "30.3",
-   "Team": "PHO",
-   "FILTERS": "pos=f|mpg>10|mpg>20|mpg>30|age>25|age>30|NBAteam|g>5|g>10|g>20|Mikal"
-  },
-  {
    "Player": "A. Wiggins, ATL, GF",
    "FPPG": "18.8",
    "FPPM": "0.73",
@@ -3083,6 +3063,46 @@
    "FILTERS": "pos=f|mpg>10|mpg>20|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<15|con<20|Tari"
   },
   {
+   "Player": "T. Harris, SAS, F",
+   "FPPG": "18.5",
+   "FPPM": "0.84",
+   "G": "6",
+   "MPG": "22.0",
+   "PPG": "9.3",
+   "RPG": "6.8",
+   "APG": "1.8",
+   "BPG": "0.5",
+   "SPG": "1.3",
+   "OWN": "63.8",
+   "ADP": "153.1",
+   "CON": "$15.0M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "34.5",
+   "Team": "PHO",
+   "FILTERS": "pos=f|mpg>10|mpg>20|age>25|age>30|NBAteam|Disney|g>5|con<20|Tobias"
+  },
+  {
+   "Player": "M. Bridges, NYK, F",
+   "FPPG": "18.5",
+   "FPPM": "0.61",
+   "G": "31",
+   "MPG": "30.4",
+   "PPG": "11.4",
+   "RPG": "3.7",
+   "APG": "3.0",
+   "BPG": "0.6",
+   "SPG": "1.1",
+   "OWN": "60.1",
+   "ADP": "112.9",
+   "CON": "$33.5M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "30.3",
+   "Team": "PHO",
+   "FILTERS": "pos=f|mpg>10|mpg>20|mpg>30|age>25|age>30|NBAteam|g>5|g>10|g>20|g>30|Mikal"
+  },
+  {
    "Player": "T. Shannon Jr., MIN, GF",
    "FPPG": "18.5",
    "FPPM": "0.75",
@@ -3121,26 +3141,6 @@
    "Age": "24.3",
    "Team": "LEV",
    "FILTERS": "pos=f|mpg>10|mpg>20|FTuser|age<25|age<30|NBAteam|g>5|g>10|g>20|Peyton"
-  },
-  {
-   "Player": "T. Harris, SAS, F",
-   "FPPG": "18.2",
-   "FPPM": "0.83",
-   "G": "5",
-   "MPG": "21.9",
-   "PPG": "9.6",
-   "RPG": "6.6",
-   "APG": "2.0",
-   "BPG": "0.2",
-   "SPG": "1.4",
-   "OWN": "63.8",
-   "ADP": "153.1",
-   "CON": "$15.0M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "34.5",
-   "Team": "PHO",
-   "FILTERS": "pos=f|mpg>10|mpg>20|age>25|age>30|NBAteam|Disney|con<20|Tobias"
   },
   {
    "Player": "C. Johnson, DEN, F",
@@ -3203,7 +3203,7 @@
    "FILTERS": "pos=c|mpg>10|mpg>20|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<10|con<15|con<20|Jaxson"
   },
   {
-   "Player": "A. Gordon, DEN, FC",
+   "Player": "A. Gordon, LAC, FC",
    "FPPG": "18.0",
    "FPPM": "0.64",
    "G": "25",
@@ -3221,26 +3221,6 @@
    "Age": "31.3",
    "Team": "SAN",
    "FILTERS": "pos=f|pos=fc|pos=c|mpg>10|mpg>20|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|Aaron"
-  },
-  {
-   "Player": "J. Champagnie, SAS, F",
-   "FPPG": "17.8",
-   "FPPM": "0.62",
-   "G": "32",
-   "MPG": "28.6",
-   "PPG": "10.7",
-   "RPG": "4.9",
-   "APG": "1.7",
-   "BPG": "0.5",
-   "SPG": "0.8",
-   "OWN": "45.0",
-   "ADP": "165.2",
-   "CON": "$15.4M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "25.5",
-   "Team": "-",
-   "FILTERS": "pos=f|mpg>10|mpg>20|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|g>30|con<20|Julian"
   },
   {
    "Player": "P. Achiuwa, SAC, F",
@@ -3303,6 +3283,26 @@
    "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|mpg>20|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<15|con<20|Quentin"
   },
   {
+   "Player": "J. Champagnie, SAS, F",
+   "FPPG": "17.6",
+   "FPPM": "0.61",
+   "G": "33",
+   "MPG": "28.8",
+   "PPG": "10.5",
+   "RPG": "4.9",
+   "APG": "1.7",
+   "BPG": "0.5",
+   "SPG": "0.8",
+   "OWN": "45.0",
+   "ADP": "165.2",
+   "CON": "$15.4M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "25.5",
+   "Team": "-",
+   "FILTERS": "pos=f|mpg>10|mpg>20|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|g>30|con<20|Julian"
+  },
+  {
    "Player": "M. Turner, MIL, C",
    "FPPG": "17.5",
    "FPPM": "0.67",
@@ -3323,7 +3323,7 @@
    "FILTERS": "pos=c|mpg>10|mpg>20|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|Myles"
   },
   {
-   "Player": "D. Jones Jr., LAC, GF",
+   "Player": "D. Jones Jr., DEN, GF",
    "FPPG": "17.4",
    "FPPM": "0.64",
    "G": "27",
@@ -4183,7 +4183,7 @@
    "FILTERS": "pos=g|mpg>10|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|con<2|con<5|con<10|con<15|con<20|Javon"
   },
   {
-   "Player": "K. Dunn, LAC, G",
+   "Player": "K. Dunn, DEN, G",
    "FPPG": "14.5",
    "FPPM": "0.63",
    "G": "28",
@@ -6343,26 +6343,6 @@
    "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|age<30|age>25|NBAteam|Disney|g>5|g>10|con<20|Gary"
   },
   {
-   "Player": "T. Kolek, NYK, G",
-   "FPPG": "9.1",
-   "FPPM": "0.71",
-   "G": "25",
-   "MPG": "12.8",
-   "PPG": "4.1",
-   "RPG": "1.7",
-   "APG": "3.5",
-   "BPG": "0.1",
-   "SPG": "0.4",
-   "OWN": "27.2",
-   "ADP": "267.8",
-   "CON": "$2.3M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "25.8",
-   "Team": "-",
-   "FILTERS": "pos=g|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Tyler"
-  },
-  {
    "Player": "H. Steinbach, CHA, F",
    "FPPG": "9.0",
    "FPPM": "0.76",
@@ -6441,6 +6421,26 @@
    "Age": "33.6",
    "Team": "-",
    "FILTERS": "pos=f|mpg>10|FTavail|age>25|age>30|NBAteam|g>5|g>10|con<15|con<20|Royce"
+  },
+  {
+   "Player": "T. Kolek, NYK, G",
+   "FPPG": "8.8",
+   "FPPM": "0.71",
+   "G": "26",
+   "MPG": "12.4",
+   "PPG": "3.9",
+   "RPG": "1.7",
+   "APG": "3.4",
+   "BPG": "0.1",
+   "SPG": "0.4",
+   "OWN": "27.2",
+   "ADP": "267.8",
+   "CON": "$2.3M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "25.8",
+   "Team": "-",
+   "FILTERS": "pos=g|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Tyler"
   },
   {
    "Player": "A. Bona, PHI, C",
@@ -6546,13 +6546,13 @@
    "Player": "L. Kornet, SAS, C",
    "FPPG": "8.6",
    "FPPM": "0.59",
-   "G": "29",
-   "MPG": "14.6",
+   "G": "30",
+   "MPG": "14.5",
    "PPG": "3.6",
    "RPG": "3.6",
-   "APG": "1.2",
+   "APG": "1.1",
    "BPG": "0.4",
-   "SPG": "0.1",
+   "SPG": "0.2",
    "OWN": "30.7",
    "ADP": "176.2",
    "CON": "$10.5M",
@@ -6561,6 +6561,26 @@
    "Age": "31.5",
    "Team": "-",
    "FILTERS": "pos=c|mpg>10|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|con<15|con<20|Luke"
+  },
+  {
+   "Player": "C. Bryant, SAS, F",
+   "FPPG": "8.6",
+   "FPPM": "0.53",
+   "G": "32",
+   "MPG": "16.1",
+   "PPG": "4.8",
+   "RPG": "2.5",
+   "APG": "0.9",
+   "BPG": "0.3",
+   "SPG": "0.6",
+   "OWN": "22.2",
+   "ADP": "229.7",
+   "CON": "$5.1M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "21.1",
+   "Team": "-",
+   "FILTERS": "pos=f|mpg>10|FTavail|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|g>30|con<10|con<15|con<20|Carter"
   },
   {
    "Player": "J. Pierre Jr., NOP, G",
@@ -6581,26 +6601,6 @@
    "Age": "24.5",
    "Team": "-",
    "FILTERS": "pos=g|mpg>10|FTavail|age<25|age<30|NBAteam|g>5|con<2|con<5|con<10|con<15|con<20|Jaron"
-  },
-  {
-   "Player": "C. Bryant, SAS, F",
-   "FPPG": "8.5",
-   "FPPM": "0.53",
-   "G": "31",
-   "MPG": "16.1",
-   "PPG": "4.7",
-   "RPG": "2.5",
-   "APG": "0.9",
-   "BPG": "0.3",
-   "SPG": "0.6",
-   "OWN": "22.2",
-   "ADP": "229.7",
-   "CON": "$5.1M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "21.1",
-   "Team": "-",
-   "FILTERS": "pos=f|mpg>10|FTavail|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|g>30|con<10|con<15|con<20|Carter"
   },
   {
    "Player": "B. Smith, IND, G",
@@ -6803,7 +6803,7 @@
    "FILTERS": "pos=f|mpg>10|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Larry"
   },
   {
-   "Player": "B. Wesley, *FA, G",
+   "Player": "B. Wesley, IND, G",
    "FPPG": "7.8",
    "FPPM": "0.55",
    "G": "5",
@@ -6820,7 +6820,7 @@
    "FPPP": "0.00",
    "Age": "23.8",
    "Team": "-",
-   "FILTERS": "pos=g|mpg>10|FTavail|age<25|age<30|con<2|con<5|con<10|con<15|con<20|Blake"
+   "FILTERS": "pos=g|mpg>10|FTavail|age<25|age<30|NBAteam|Disney|con<2|con<5|con<10|con<15|con<20|Blake"
   },
   {
    "Player": "J. Clark, MIN, GF",
@@ -6983,26 +6983,6 @@
    "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|con<10|con<15|con<20|Tim"
   },
   {
-   "Player": "J. Wiseman, NYK, C",
-   "FPPG": "7.5",
-   "FPPM": "0.74",
-   "G": "19",
-   "MPG": "10.1",
-   "PPG": "3.4",
-   "RPG": "3.8",
-   "APG": "0.3",
-   "BPG": "0.7",
-   "SPG": "0.2",
-   "OWN": "15.6",
-   "ADP": "212.1",
-   "CON": "$2.4M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "25.8",
-   "Team": "-",
-   "FILTERS": "pos=c|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|g>10|con<5|con<10|con<15|con<20|James"
-  },
-  {
    "Player": "M. Peavy, OKC, GF",
    "FPPG": "7.5",
    "FPPM": "0.46",
@@ -7063,6 +7043,26 @@
    "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<10|con<15|con<20|Josh"
   },
   {
+   "Player": "J. Alvarado, NYK, G",
+   "FPPG": "7.4",
+   "FPPM": "0.58",
+   "G": "23",
+   "MPG": "12.8",
+   "PPG": "4.7",
+   "RPG": "1.2",
+   "APG": "1.7",
+   "BPG": "0.2",
+   "SPG": "0.4",
+   "OWN": "18.0",
+   "ADP": "241.0",
+   "CON": "$4.4M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "28.7",
+   "Team": "-",
+   "FILTERS": "pos=g|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Jose"
+  },
+  {
    "Player": "T. Smith, DET, C",
    "FPPG": "7.4",
    "FPPM": "0.76",
@@ -7121,6 +7121,26 @@
    "Age": "31.3",
    "Team": "-",
    "FILTERS": "pos=g|mpg>10|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Jevon"
+  },
+  {
+   "Player": "J. Wiseman, NYK, C",
+   "FPPG": "7.3",
+   "FPPM": "0.73",
+   "G": "20",
+   "MPG": "10.1",
+   "PPG": "3.4",
+   "RPG": "3.7",
+   "APG": "0.3",
+   "BPG": "0.7",
+   "SPG": "0.2",
+   "OWN": "15.6",
+   "ADP": "212.1",
+   "CON": "$2.4M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "25.8",
+   "Team": "-",
+   "FILTERS": "pos=c|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|g>10|con<5|con<10|con<15|con<20|James"
   },
   {
    "Player": "J. Green, UTA, G",
@@ -7223,26 +7243,6 @@
    "FILTERS": "pos=f|FTavail|age<25|age<30|NBAteam|g>5|g>10|con<2|con<5|con<10|con<15|con<20|Graham"
   },
   {
-   "Player": "J. Alvarado, NYK, G",
-   "FPPG": "7.0",
-   "FPPM": "0.57",
-   "G": "22",
-   "MPG": "12.3",
-   "PPG": "4.5",
-   "RPG": "1.1",
-   "APG": "1.7",
-   "BPG": "0.2",
-   "SPG": "0.3",
-   "OWN": "18.0",
-   "ADP": "241.0",
-   "CON": "$4.4M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "28.7",
-   "Team": "-",
-   "FILTERS": "pos=g|mpg>10|FTavail|age<30|age>25|NBAteam|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Jose"
-  },
-  {
    "Player": "J. Kent, POR, F",
    "FPPG": "7.0",
    "FPPM": "0.46",
@@ -7263,7 +7263,7 @@
    "FILTERS": "pos=f|mpg>10|FTavail|age<25|age<30|NBAteam|Disney|g>5|g>10|con<2|con<5|con<10|con<15|con<20|Jayson"
   },
   {
-   "Player": "T. Key, *FA, G",
+   "Player": "T. Key, TOR, G",
    "FPPG": "7.0",
    "FPPM": "0.39",
    "G": "1",
@@ -7278,9 +7278,9 @@
    "CON": "$-M",
    "Poss/G": "",
    "FPPP": "0.00",
-   "Age": "2,028.4",
+   "Age": "28.2",
    "Team": "-",
-   "FILTERS": "pos=g|mpg>10|FTavail|age<25|age<30|con<2|con<5|con<10|con<15|con<20|Tyreke"
+   "FILTERS": "pos=g|mpg>10|FTavail|age<30|age>25|NBAteam|Disney|con<2|con<5|con<10|con<15|con<20|Tyreke"
   },
   {
    "Player": "S. de Larrea, DAL, G",
@@ -7301,26 +7301,6 @@
    "Age": "21.1",
    "Team": "PUN",
    "FILTERS": "pos=g|mpg>10|age<25|age<30|NBAteam|Disney|con<5|con<10|con<15|con<20|Sergio"
-  },
-  {
-   "Player": "J. Clarkson, NYK, GF",
-   "FPPG": "6.9",
-   "FPPM": "0.72",
-   "G": "13",
-   "MPG": "9.6",
-   "PPG": "4.9",
-   "RPG": "1.5",
-   "APG": "0.4",
-   "BPG": "0.2",
-   "SPG": "0.2",
-   "OWN": "15.6",
-   "ADP": "258.1",
-   "CON": "$2.4M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "34.6",
-   "Team": "-",
-   "FILTERS": "pos=g|pos=gf|pos=f|FTavail|age>25|age>30|NBAteam|g>5|g>10|con<5|con<10|con<15|con<20|Jordan"
   },
   {
    "Player": "O. Prosper, MEM, F",
@@ -7361,6 +7341,26 @@
    "Age": "20.9",
    "Team": "-",
    "FILTERS": "pos=f|mpg>10|FTavail|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Will"
+  },
+  {
+   "Player": "J. Clarkson, NYK, GF",
+   "FPPG": "6.8",
+   "FPPM": "0.68",
+   "G": "14",
+   "MPG": "10.0",
+   "PPG": "4.9",
+   "RPG": "1.6",
+   "APG": "0.4",
+   "BPG": "0.1",
+   "SPG": "0.2",
+   "OWN": "15.6",
+   "ADP": "258.1",
+   "CON": "$2.4M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "34.6",
+   "Team": "-",
+   "FILTERS": "pos=g|pos=gf|pos=f|FTavail|age>25|age>30|NBAteam|g>5|g>10|con<5|con<10|con<15|con<20|Jordan"
   },
   {
    "Player": "B. Carrington, WAS, G",
@@ -7823,7 +7823,7 @@
    "FILTERS": "pos=c|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Tarris"
   },
   {
-   "Player": "G. Vincent, *FA, G",
+   "Player": "G. Vincent, SAC, G",
    "FPPG": "5.8",
    "FPPM": "0.47",
    "G": "12",
@@ -7840,7 +7840,7 @@
    "FPPP": "0.00",
    "Age": "30.6",
    "Team": "-",
-   "FILTERS": "pos=g|mpg>10|FTavail|age>25|age>30|g>5|g>10|con<5|con<10|con<15|con<20|Gabe"
+   "FILTERS": "pos=g|mpg>10|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|con<5|con<10|con<15|con<20|Gabe"
   },
   {
    "Player": "J. Cain, ORL, GF",
@@ -8086,11 +8086,11 @@
    "Player": "P. Dadiet, NYK, GF",
    "FPPG": "5.4",
    "FPPM": "0.56",
-   "G": "15",
+   "G": "16",
    "MPG": "9.6",
    "PPG": "3.7",
    "RPG": "0.8",
-   "APG": "0.7",
+   "APG": "0.6",
    "BPG": "0.1",
    "SPG": "0.3",
    "OWN": "3.7",
@@ -8425,14 +8425,14 @@
   {
    "Player": "J. Gillespie, SAS, G",
    "FPPG": "4.5",
-   "FPPM": "0.50",
-   "G": "12",
-   "MPG": "9.1",
-   "PPG": "2.7",
+   "FPPM": "0.49",
+   "G": "13",
+   "MPG": "9.3",
+   "PPG": "2.8",
    "RPG": "0.5",
-   "APG": "0.9",
+   "APG": "0.8",
    "BPG": "0.1",
-   "SPG": "0.6",
+   "SPG": "0.5",
    "OWN": "6.9",
    "ADP": "127.9",
    "CON": "$-M",
@@ -9003,7 +9003,7 @@
    "FILTERS": "pos=g|FTavail|age<25|age<30|NBAteam|Disney|g>5|con<10|con<15|con<20|Jaden"
   },
   {
-   "Player": "Z. Nnaji, DEN, FC",
+   "Player": "Z. Nnaji, LAC, FC",
    "FPPG": "3.0",
    "FPPM": "0.85",
    "G": "7",
@@ -9463,7 +9463,7 @@
    "FILTERS": "pos=g|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|con<10|con<15|con<20|Tre"
   },
   {
-   "Player": "M. Plumlee, SAC, C",
+   "Player": "M. Plumlee, *FA, C",
    "FPPG": "2.0",
    "FPPM": "0.44",
    "G": "2",
@@ -9480,7 +9480,7 @@
    "FPPP": "0.00",
    "Age": "36.8",
    "Team": "-",
-   "FILTERS": "pos=c|FTavail|age>25|age>30|NBAteam|Disney|con<2|con<5|con<10|con<15|con<20|Mason"
+   "FILTERS": "pos=c|FTavail|age>25|age>30|con<2|con<5|con<10|con<15|con<20|Mason"
   },
   {
    "Player": "A. Johnson, NOP, G",
@@ -9703,7 +9703,7 @@
    "FILTERS": "pos=f|FTavail|age<25|age<30|NBAteam|Disney|con<2|con<5|con<10|con<15|con<20|Dillon"
   },
   {
-   "Player": "J. Ukomadu, *FA, G",
+   "Player": "J. Ukomadu, WAS, F",
    "FPPG": "1.5",
    "FPPM": "0.83",
    "G": "2",
@@ -9718,9 +9718,9 @@
    "CON": "$-M",
    "Poss/G": "",
    "FPPP": "0.00",
-   "Age": "2,028.4",
+   "Age": "25.2",
    "Team": "-",
-   "FILTERS": "pos=g|FTavail|age<25|age<30|con<2|con<5|con<10|con<15|con<20|John"
+   "FILTERS": "pos=f|FTavail|age<30|age>25|NBAteam|Disney|con<2|con<5|con<10|con<15|con<20|John"
   },
   {
    "Player": "J. Wilson, ATL, F",
@@ -12203,7 +12203,7 @@
    "FILTERS": "pos=c|FTavail|age>25|age>30|con<2|con<5|con<10|con<15|con<20|Kelly"
   },
   {
-   "Player": "O. Robinson, CHI, C",
+   "Player": "O. Robinson, *FA, C",
    "FPPG": "",
    "FPPM": "",
    "G": "",
@@ -12220,7 +12220,7 @@
    "FPPP": "",
    "Age": "26.5",
    "Team": "-",
-   "FILTERS": "pos=c|FTavail|age<30|age>25|NBAteam|con<2|con<5|con<10|con<15|con<20|Orlando"
+   "FILTERS": "pos=c|FTavail|age<30|age>25|con<2|con<5|con<10|con<15|con<20|Orlando"
   },
   {
    "Player": "M. Ajinca, *FA, GF",
@@ -13363,7 +13363,7 @@
    "FILTERS": "pos=g|pos=gf|pos=f|FTavail|age>25|age>30|con<2|con<5|con<10|con<15|con<20|Cody"
   },
   {
-   "Player": "T. Jemison, TOR, FC",
+   "Player": "T. Jemison, *FA, FC",
    "FPPG": "",
    "FPPM": "",
    "G": "",
@@ -13380,7 +13380,7 @@
    "FPPP": "",
    "Age": "27.1",
    "Team": "-",
-   "FILTERS": "pos=f|pos=fc|pos=c|FTavail|age<30|age>25|NBAteam|Disney|con<2|con<5|con<10|con<15|con<20|Trey"
+   "FILTERS": "pos=f|pos=fc|pos=c|FTavail|age<30|age>25|con<2|con<5|con<10|con<15|con<20|Trey"
   },
   {
    "Player": "N. Noel, *FA, C",
@@ -21623,7 +21623,7 @@
    "FILTERS": "pos=f|pos=fc|pos=c|FTavail|age<25|age<30|con<2|con<5|con<10|con<15|con<20|Kenneth"
   },
   {
-   "Player": "C. Swider, LAL, F",
+   "Player": "C. Swider, *FA, F",
    "FPPG": "",
    "FPPM": "",
    "G": "",
@@ -21640,7 +21640,7 @@
    "FPPP": "",
    "Age": "27.7",
    "Team": "-",
-   "FILTERS": "pos=f|FTavail|age<30|age>25|NBAteam|Disney|con<2|con<5|con<10|con<15|con<20|Cole"
+   "FILTERS": "pos=f|FTavail|age<30|age>25|con<2|con<5|con<10|con<15|con<20|Cole"
   },
   {
    "Player": "T. Hudgins, *FA, G",
@@ -22943,7 +22943,7 @@
    "FILTERS": "pos=g|FTavail|age<30|age>25|con<2|con<5|con<10|con<15|con<20|Zavier"
   },
   {
-   "Player": "M. Williams, SAS, C",
+   "Player": "M. Williams, *FA, C",
    "FPPG": "",
    "FPPM": "",
    "G": "",
@@ -22960,7 +22960,7 @@
    "FPPP": "",
    "Age": "28.4",
    "Team": "-",
-   "FILTERS": "pos=c|FTavail|age<30|age>25|NBAteam|Disney|con<2|con<5|con<10|con<15|con<20|Malik"
+   "FILTERS": "pos=c|FTavail|age<30|age>25|con<2|con<5|con<10|con<15|con<20|Malik"
   },
   {
    "Player": "T. Allen, *FA, GF",
@@ -23023,7 +23023,7 @@
    "FILTERS": "pos=f|pos=fc|pos=c|FTavail|age<30|age>25|con<2|con<5|con<10|con<15|con<20|Anton"
   },
   {
-   "Player": "K. McCullar Jr., TOR, F",
+   "Player": "K. McCullar Jr., *FA, F",
    "FPPG": "",
    "FPPM": "",
    "G": "",
@@ -23040,7 +23040,7 @@
    "FPPP": "",
    "Age": "25.8",
    "Team": "-",
-   "FILTERS": "pos=f|FTavail|age<30|age>25|NBAteam|Disney|con<2|con<5|con<10|con<15|con<20|Kevin"
+   "FILTERS": "pos=f|FTavail|age<30|age>25|con<2|con<5|con<10|con<15|con<20|Kevin"
   },
   {
    "Player": "U. Chomche, *FA, C",
@@ -24683,7 +24683,7 @@
    "FILTERS": "pos=f|FTavail|age<25|age<30|con<2|con<5|con<10|con<15|con<20|Alex"
   },
   {
-   "Player": "T. Peter, SAS, G",
+   "Player": "T. Peter, *FA, G",
    "FPPG": "",
    "FPPM": "",
    "G": "",
@@ -24700,7 +24700,7 @@
    "FPPP": "",
    "Age": "24.8",
    "Team": "-",
-   "FILTERS": "pos=g|FTavail|age<25|age<30|NBAteam|Disney|con<2|con<5|con<10|con<15|con<20|Taelon"
+   "FILTERS": "pos=g|FTavail|age<25|age<30|con<2|con<5|con<10|con<15|con<20|Taelon"
   },
   {
    "Player": "M. Shulga, *FA, G",

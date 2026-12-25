@@ -110,17 +110,17 @@
   },
   {
    "tag": "A",
-   "text": "K. Towns",
+   "text": "A. Sengun",
    "cls": "",
-   "href": "/nba/karl-anthony-towns",
+   "href": "/nba/alperen-sengun",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "A. Sengun",
+   "text": "K. Towns",
    "cls": "",
-   "href": "/nba/alperen-sengun",
+   "href": "/nba/karl-anthony-towns",
    "onclick": "",
    "opts": null
   },
@@ -182,17 +182,17 @@
   },
   {
    "tag": "A",
-   "text": "D. Booker",
+   "text": "J. Brunson",
    "cls": "",
-   "href": "/nba/devin-booker",
+   "href": "/nba/jalen-brunson",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "J. Brunson",
+   "text": "D. Booker",
    "cls": "",
-   "href": "/nba/jalen-brunson",
+   "href": "/nba/devin-booker",
    "onclick": "",
    "opts": null
   },
