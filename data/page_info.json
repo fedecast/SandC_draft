@@ -30,25 +30,121 @@
   },
   {
    "tag": "A",
-   "text": "V. Wembanyama",
+   "text": "S. Curry",
    "cls": "",
-   "href": "/nba/victor-wembanyama",
+   "href": "/nba/stephen-curry",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "L. Doncic",
+   "text": "L. James",
    "cls": "",
-   "href": "/nba/luka-doncic",
+   "href": "/nba/lebron-james",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "G. Antetokounmpo",
+   "text": "K. Durant",
    "cls": "",
-   "href": "/nba/giannis-antetokounmpo",
+   "href": "/nba/kevin-durant",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "J. Harden",
+   "cls": "",
+   "href": "/nba/james-harden",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "K. Irving",
+   "cls": "",
+   "href": "/nba/kyrie-irving",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "P. George",
+   "cls": "",
+   "href": "/nba/paul-george",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "J. Holiday",
+   "cls": "",
+   "href": "/nba/jrue-holiday",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "B. Lopez",
+   "cls": "",
+   "href": "/nba/brook-lopez",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "D. DeRozan",
+   "cls": "",
+   "href": "/nba/demar-derozan",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "A. Horford",
+   "cls": "",
+   "href": "/nba/al-horford",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "D. Jordan",
+   "cls": "",
+   "href": "/nba/deandre-jordan",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "M. Conley",
+   "cls": "",
+   "href": "/nba/mike-conley",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "T. Proctor",
+   "cls": "",
+   "href": "/nba/tyrese-proctor",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "R. Fleming",
+   "cls": "",
+   "href": "/nba/rasheer-fleming",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "O. Dieng",
+   "cls": "",
+   "href": "/nba/ousmane-dieng",
    "onclick": "",
    "opts": null
   },
@@ -62,169 +158,73 @@
   },
   {
    "tag": "A",
-   "text": "N. Jokic",
+   "text": "I. Okoro",
    "cls": "",
-   "href": "/nba/nikola-jokic",
+   "href": "/nba/isaac-okoro",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "A. Edwards",
+   "text": "G. Jackson II",
    "cls": "",
-   "href": "/nba/anthony-edwards",
+   "href": "/nba/gg-jackson",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "S. Barnes",
+   "text": "A. Nembhard",
    "cls": "",
-   "href": "/nba/scottie-barnes",
+   "href": "/nba/andrew-nembhard",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "J. Tatum",
+   "text": "K. Anderson",
    "cls": "",
-   "href": "/nba/jayson-tatum",
+   "href": "/nba/kyle-anderson",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "S. Gilgeous-Alexander",
+   "text": "B. Miller",
    "cls": "",
-   "href": "/nba/shai-gilgeous-alexander",
+   "href": "/nba/baba-miller",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "A. Davis",
+   "text": "N. Clifford",
    "cls": "",
-   "href": "/nba/anthony-davis",
+   "href": "/nba/nique-clifford",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "A. Sengun",
+   "text": "B. Miller",
    "cls": "",
-   "href": "/nba/alperen-sengun",
+   "href": "/nba/brandon-miller",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "K. Towns",
+   "text": "S. Castle",
    "cls": "",
-   "href": "/nba/karl-anthony-towns",
+   "href": "/nba/stephon-castle",
    "onclick": "",
    "opts": null
   },
   {
    "tag": "A",
-   "text": "F. Wagner",
+   "text": "N. Queta",
    "cls": "",
-   "href": "/nba/franz-wagner",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "C. Cunningham",
-   "cls": "",
-   "href": "/nba/cade-cunningham",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "S. Curry",
-   "cls": "",
-   "href": "/nba/stephen-curry",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "J. Murray",
-   "cls": "",
-   "href": "/nba/jamal-murray",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "P. Banchero",
-   "cls": "",
-   "href": "/nba/paolo-banchero",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "D. Avdija",
-   "cls": "",
-   "href": "/nba/deni-avdija",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "D. Mitchell",
-   "cls": "",
-   "href": "/nba/donovan-mitchell",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "J. Brunson",
-   "cls": "",
-   "href": "/nba/jalen-brunson",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "D. Booker",
-   "cls": "",
-   "href": "/nba/devin-booker",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "D. Acuff Jr.",
-   "cls": "",
-   "href": "/nba/darius-acuff",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "J. Johnson",
-   "cls": "",
-   "href": "/nba/jalen-johnson",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "J. Embiid",
-   "cls": "",
-   "href": "/nba/joel-embiid",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "B. Adebayo",
-   "cls": "",
-   "href": "/nba/bam-adebayo",
+   "href": "/nba/neemias-queta",
    "onclick": "",
    "opts": null
   },
