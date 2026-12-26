@@ -30,6 +30,14 @@
   },
   {
    "tag": "A",
+   "text": "V. Wembanyama",
+   "cls": "",
+   "href": "/nba/victor-wembanyama",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
    "text": "L. Doncic",
    "cls": "",
    "href": "/nba/luka-doncic",
@@ -46,6 +54,14 @@
   },
   {
    "tag": "A",
+   "text": "C. Flagg",
+   "cls": "",
+   "href": "/nba/cooper-flagg",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
    "text": "N. Jokic",
    "cls": "",
    "href": "/nba/nikola-jokic",
@@ -57,6 +73,14 @@
    "text": "A. Edwards",
    "cls": "",
    "href": "/nba/anthony-edwards",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "S. Barnes",
+   "cls": "",
+   "href": "/nba/scottie-barnes",
    "onclick": "",
    "opts": null
   },
@@ -86,9 +110,33 @@
   },
   {
    "tag": "A",
+   "text": "A. Sengun",
+   "cls": "",
+   "href": "/nba/alperen-sengun",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
    "text": "K. Towns",
    "cls": "",
    "href": "/nba/karl-anthony-towns",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "F. Wagner",
+   "cls": "",
+   "href": "/nba/franz-wagner",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "C. Cunningham",
+   "cls": "",
+   "href": "/nba/cade-cunningham",
    "onclick": "",
    "opts": null
   },
@@ -105,6 +153,14 @@
    "text": "S. Curry",
    "cls": "",
    "href": "/nba/stephen-curry",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "P. Banchero",
+   "cls": "",
+   "href": "/nba/paolo-banchero",
    "onclick": "",
    "opts": null
   },
@@ -142,6 +198,22 @@
   },
   {
    "tag": "A",
+   "text": "D. Acuff Jr.",
+   "cls": "",
+   "href": "/nba/darius-acuff",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
+   "text": "J. Johnson",
+   "cls": "",
+   "href": "/nba/jalen-johnson",
+   "onclick": "",
+   "opts": null
+  },
+  {
+   "tag": "A",
    "text": "J. Embiid",
    "cls": "",
    "href": "/nba/joel-embiid",
@@ -153,78 +225,6 @@
    "text": "T. Maxey",
    "cls": "",
    "href": "/nba/tyrese-maxey",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "B. Adebayo",
-   "cls": "",
-   "href": "/nba/bam-adebayo",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "Z. Williamson",
-   "cls": "",
-   "href": "/nba/zion-williamson",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "T. Haliburton",
-   "cls": "",
-   "href": "/nba/tyrese-haliburton",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "K. Leonard",
-   "cls": "",
-   "href": "/nba/kawhi-leonard",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "J. Randle",
-   "cls": "",
-   "href": "/nba/julius-randle",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "L. James",
-   "cls": "",
-   "href": "/nba/lebron-james",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "P. Siakam",
-   "cls": "",
-   "href": "/nba/pascal-siakam",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "K. Durant",
-   "cls": "",
-   "href": "/nba/kevin-durant",
-   "onclick": "",
-   "opts": null
-  },
-  {
-   "tag": "A",
-   "text": "D. Sabonis",
-   "cls": "",
-   "href": "/nba/domantas-sabonis",
    "onclick": "",
    "opts": null
   },
