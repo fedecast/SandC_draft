@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:59:37+00:00",
+ "updated": "2026-12-29T20:44:25+00:00",
  "count": 1263,
  "columns": [
   "Player",
@@ -4119,8 +4119,8 @@
    "Poss/G": "",
    "FPPP": "0.00",
    "Age": "31.3",
-   "Team": "-",
-   "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|mpg>20|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|con<15|con<20|Caleb"
+   "Team": "WAS",
+   "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|mpg>20|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|con<15|con<20|Caleb"
   },
   {
    "Player": "G. Santos, GSW, F",
@@ -4279,8 +4279,8 @@
    "Poss/G": "",
    "FPPP": "0.00",
    "Age": "32.8",
-   "Team": "WAS",
-   "FILTERS": "pos=g|mpg>10|mpg>20|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|g>30|con<10|con<15|con<20|Kris"
+   "Team": "-",
+   "FILTERS": "pos=g|mpg>10|mpg>20|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|g>30|con<10|con<15|con<20|Kris"
   },
   {
    "Player": "M. Johnson Jr., DAL, FC",

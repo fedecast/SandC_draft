@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:59:37+00:00",
+ "updated": "2026-12-29T20:44:25+00:00",
  "count": 1007,
  "columns": [
   "Player",
@@ -263,26 +263,6 @@
    "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|mpg>20|FTavail|age>25|age>30|NBAteam|g>5|g>10|g>20|con<10|con<15|con<20|Sam"
   },
   {
-   "Player": "C. Martin, DAL, GF",
-   "FPPG": "14.8",
-   "FPPM": "0.62",
-   "G": "23",
-   "MPG": "23.8",
-   "PPG": "8.0",
-   "RPG": "3.4",
-   "APG": "2.8",
-   "BPG": "0.3",
-   "SPG": "1.2",
-   "OWN": "32.3",
-   "ADP": "290.4",
-   "CON": "$10.0M",
-   "Poss/G": "",
-   "FPPP": "0.00",
-   "Age": "31.3",
-   "Team": "-",
-   "FILTERS": "pos=g|pos=gf|pos=f|mpg>10|mpg>20|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|con<15|con<20|Caleb"
-  },
-  {
    "Player": "G. Santos, GSW, F",
    "FPPG": "14.7",
    "FPPM": "0.68",
@@ -341,6 +321,26 @@
    "Age": "32.8",
    "Team": "-",
    "FILTERS": "pos=f|mpg>10|mpg>20|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|Jerami"
+  },
+  {
+   "Player": "K. Dunn, DEN, G",
+   "FPPG": "14.4",
+   "FPPM": "0.61",
+   "G": "31",
+   "MPG": "23.6",
+   "PPG": "5.9",
+   "RPG": "3.7",
+   "APG": "3.7",
+   "BPG": "0.4",
+   "SPG": "2.0",
+   "OWN": "40.2",
+   "ADP": "215.3",
+   "CON": "$5.7M",
+   "Poss/G": "",
+   "FPPP": "0.00",
+   "Age": "32.8",
+   "Team": "-",
+   "FILTERS": "pos=g|mpg>10|mpg>20|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|g>30|con<10|con<15|con<20|Kris"
   },
   {
    "Player": "J. Poole, BKN, G",
