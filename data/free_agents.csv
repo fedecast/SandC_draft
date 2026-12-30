@@ -49,7 +49,7 @@ Player,FPPG,FPPM,G,MPG,PPG,RPG,APG,BPG,SPG,OWN,ADP,CON,Poss/G,FPPP,Age,Team,FILT
 "S. Mykhailiuk, UTA, GF",10.4,0.51,28,20.6,6.9,2.1,1.6,0.1,0.5,17.7,285.5,$3.9M,,0.00,29.6,-,pos=g|pos=gf|pos=f|mpg>10|mpg>20|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<5|con<10|con<15|con<20|Svi
 "G. Dick, LAC, GF",10.4,0.68,25,15.4,6.4,3.1,0.9,0.1,0.6,22.5,261.7,$7.1M,,0.00,23.1,-,pos=g|pos=gf|pos=f|mpg>10|FTavail|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|con<10|con<15|con<20|Gradey
 "G. Jackson II, MEM, FC",10.3,0.69,12,15.0,6.7,3.0,1.0,0.4,0.3,27.0,146.5,$2.4M,,0.00,22.0,-,pos=f|pos=fc|pos=c|mpg>10|FTavail|age<25|age<30|NBAteam|Disney|g>5|g>10|con<5|con<10|con<15|con<20|GG
-"R. Dunn, PHX, F",10.3,0.60,32,17.0,4.5,4.0,1.2,0.4,0.7,21.7,260.3,$2.8M,,0.00,24.0,-,pos=f|mpg>10|FTavail|age<25|age<30|NBAteam|g>5|g>10|g>20|g>30|con<5|con<10|con<15|con<20|Ryan
+"R. Dunn, PHX, F",10.3,0.61,32,17.0,4.5,4.0,1.2,0.4,0.7,21.7,260.3,$2.8M,,0.00,24.0,-,pos=f|mpg>10|FTavail|age<25|age<30|NBAteam|g>5|g>10|g>20|g>30|con<5|con<10|con<15|con<20|Ryan
 "K. Caldwell-Pope, PHI, GF",10.2,0.44,33,23.0,5.7,2.4,1.4,0.3,0.8,18.3,271.0,$2.4M,,0.00,33.9,-,pos=g|pos=gf|pos=f|mpg>10|mpg>20|FTavail|age>25|age>30|NBAteam|Disney|g>5|g>10|g>20|g>30|con<5|con<10|con<15|con<20|Kentavious
 "N. Jovic, MIA, FC",10.2,0.66,24,15.4,5.5,2.6,2.3,0.4,0.3,25.9,232.5,$16.2M,,0.00,23.6,-,pos=f|pos=fc|pos=c|mpg>10|FTavail|age<25|age<30|NBAteam|Disney|g>5|g>10|g>20|con<20|Nikola
 "J. Slawson, IND, F",10.2,0.71,30,14.3,4.6,3.5,1.4,0.8,0.7,27.5,236.9,$-M,,0.00,27.2,-,pos=f|mpg>10|FTavail|age<30|age>25|NBAteam|Disney|g>5|g>10|g>20|con<2|con<5|con<10|con<15|con<20|Jalen
